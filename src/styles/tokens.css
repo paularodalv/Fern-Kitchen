@@ -1,0 +1,98 @@
+/* ==========================================================================
+   Tipografías locales (sin peticiones a servicios externos)
+   Baloo 2 y Nunito son fuentes variables con licencia SIL Open Font License.
+   ========================================================================== */
+@font-face {
+  font-family: 'Baloo 2';
+  src: url('../assets/fonts/baloo-2-latin-wght-normal.woff2') format('woff2');
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Nunito';
+  src: url('../assets/fonts/nunito-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ==========================================================================
+   Tokens de diseño
+   Cambia aquí los colores, radios y sombras y se actualizará toda la web.
+   ========================================================================== */
+:root {
+  /* Tipografía */
+  --font-display: 'Baloo 2', 'Nunito', ui-rounded, 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Nunito', ui-rounded, 'Segoe UI', system-ui, sans-serif;
+
+  /* Paleta */
+  --cream-50: #fffbf6;
+  --cream-100: #fff6ec;
+  --cream-200: #fcecdf;
+  --cream-300: #f6dfcd;
+
+  --peach-100: #ffe9db;
+  --peach-200: #ffd6c0;
+  --peach-300: #f9bfa3;
+
+  --pink-100: #ffe7e4;
+  --pink-200: #fbd1cc;
+  --pink-300: #f5b3ac;
+
+  --strawberry-300: #f29088;
+  --strawberry-400: #e96a60;
+  --strawberry-500: #e4574f;
+  --strawberry-600: #c9463f;
+  --strawberry-700: #a93a34;
+
+  --chocolate-300: #c79d89;
+  --chocolate-400: #9c6f5c;
+  --chocolate-500: #7a5242;
+  --chocolate-600: #5e3b2e;
+  --chocolate-700: #46291f;
+
+  --butter-200: #fbe6b6;
+  --butter-300: #f9d77f;
+  --butter-400: #f4c465;
+  --butter-500: #e9ae4a;
+
+  --leaf-400: #9bb67d;
+  --leaf-500: #7e9c60;
+
+  --white: #ffffff;
+
+  /* Colores semánticos */
+  --color-bg: var(--cream-100);
+  --color-surface: #fffdfa;
+  --color-text: var(--chocolate-600);
+  --color-heading: var(--chocolate-700);
+  --color-muted: #8a6a5c;
+  --color-accent: var(--strawberry-500);
+  --color-accent-strong: var(--strawberry-600);
+  --color-border: rgba(107, 66, 51, 0.1);
+
+  /* Radios */
+  --radius-xs: 0.5rem;
+  --radius-sm: 0.875rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 2rem;
+  --radius-xl: 2.75rem;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-sm: 0 8px 20px -14px rgba(107, 66, 51, 0.45);
+  --shadow-md: 0 20px 40px -30px rgba(107, 66, 51, 0.5);
+  --shadow-lg: 0 34px 60px -34px rgba(107, 66, 51, 0.55);
+
+  /* Medidas */
+  --container: 75rem;
+  --gutter: clamp(1rem, 4vw, 2.5rem);
+  --header-height: 5.25rem;
+
+  /* Movimiento */
+  --ease-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --transition-fast: 180ms var(--ease-soft);
+  --transition-base: 280ms var(--ease-soft);
+}

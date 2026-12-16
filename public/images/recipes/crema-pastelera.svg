@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="cremaTitle cremaDesc">
+  <title id="cremaTitle">Crema pastelera</title>
+  <desc id="cremaDesc">Ilustración de un bol de crema pastelera amarilla con varillas, una vaina de vainilla y una pequeña tarta de crema.</desc>
+  <defs>
+    <radialGradient id="cremaG" cx=".42" cy=".32" r=".8">
+      <stop offset="0" stop-color="#FFF3C4"/>
+      <stop offset=".6" stop-color="#FBE08A"/>
+      <stop offset="1" stop-color="#EFC45C"/>
+    </radialGradient>
+    <linearGradient id="bowlG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FBE3D6"/>
+    </linearGradient>
+    <linearGradient id="milkG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6DF"/>
+      <stop offset="1" stop-color="#F4D9A8"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="300" cy="424" rx="222" ry="28" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="410" rx="244" ry="38" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="406" rx="192" ry="28" fill="#FFF3E8"/>
+
+  <!-- Varillas -->
+  <g transform="rotate(24 404 150)">
+    <rect x="392" y="26" width="24" height="82" rx="11" fill="#F6A5A0" stroke="#6B4233" stroke-width="3.6"/>
+    <rect x="392" y="94" width="24" height="16" rx="4" fill="#FFF3E2" stroke="#6B4233" stroke-width="3.2"/>
+    <path d="M392 110c-24 14-34 46-26 78 4 16 14 28 26 36M416 110c24 14 34 46 26 78-4 16-14 28-26 36M404 110v116M392 122c-14 18-20 44-14 68M416 122c14 18 20 44 14 68" fill="none" stroke="#6B4233" stroke-width="3.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bol grande -->
+  <path d="M104 244c0 92 64 166 196 166s196-74 196-166H104Z" fill="url(#bowlG)" stroke="#6B4233" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M136 300c26 54 84 84 164 84s138-30 164-84" fill="none" stroke="#F6B5AE" stroke-width="8" opacity=".5"/>
+  <ellipse cx="300" cy="244" rx="196" ry="56" fill="#FFFDF8" stroke="#6B4233" stroke-width="4"/>
+  <ellipse cx="300" cy="246" rx="176" ry="46" fill="url(#cremaG)"/>
+  <!-- Remolino de crema -->
+  <path d="M170 244c26-28 82-40 140-36 48 4 86 18 108 36" fill="none" stroke="#FFF8DC" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+  <path d="M214 226c26-12 64-18 102-14" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <path d="M410 264c-20 10-52 16-84 16" fill="none" stroke="#E3B44A" stroke-width="4" stroke-linecap="round" opacity=".55"/>
+  <!-- Hilo de crema cayendo -->
+  <path d="M330 248c-2 30 10 44 4 70-4 16-24 12-24-4 0-18 14-28 12-56Z" fill="url(#cremaG)" stroke="#E3B44A" stroke-width="2.6"/>
+
+  <!-- Tarta pequeña de crema -->
+  <g transform="translate(132 340)">
+    <ellipse cx="0" cy="38" rx="56" ry="12" fill="#D9A98F" opacity=".25"/>
+    <path d="M-46 4h92l-10 30a8 8 0 0 1-8 6h-56a8 8 0 0 1-8-6L-46 4Z" fill="#E9B06A" stroke="#A9683A" stroke-width="3.4" stroke-linejoin="round"/>
+    <path d="M-44-14c0-14 20-22 44-22s44 8 44 22-20 22-44 22-44-8-44-22Z" fill="url(#cremaG)" stroke="#D9A44A" stroke-width="3"/>
+    <path d="M-26-20c10-8 30-10 44-6" fill="none" stroke="#FFF8DC" stroke-width="4" stroke-linecap="round"/>
+    <path d="M2-34c1.5-6 5-8.5 9-9.5" fill="none" stroke="#6B4233" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="14" cy="-44" r="10" fill="#E4574F" stroke="#C7443E" stroke-width="2.6"/>
+    <path d="M8-50c2-4 6-5 10-4" fill="none" stroke="#8FAE6B" stroke-width="2.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Vaina de vainilla -->
+  <path d="M446 344c20-50 34-92 66-128" fill="none" stroke="#6B4233" stroke-width="9" stroke-linecap="round"/>
+  <path d="M446 344c20-50 34-92 66-128" fill="none" stroke="#9A644B" stroke-width="3.4" stroke-linecap="round"/>
+
+  <!-- Flor de vainilla -->
+  <g transform="translate(488 188) scale(.85)">
+    <g fill="#FFFDF8" stroke="#E7C6A0" stroke-width="2.6">
+      <ellipse cx="0" cy="-20" rx="12" ry="19"/>
+      <ellipse cx="18" cy="4" rx="19" ry="12" transform="rotate(30 18 4)"/>
+      <ellipse cx="-18" cy="4" rx="19" ry="12" transform="rotate(-30 -18 4)"/>
+      <ellipse cx="11" cy="20" rx="10" ry="16" transform="rotate(-35 11 20)"/>
+      <ellipse cx="-11" cy="20" rx="10" ry="16" transform="rotate(35 -11 20)"/>
+    </g>
+    <circle cy="2" r="7" fill="#F7CB72" stroke="#D2A23A" stroke-width="2"/>
+  </g>
+  <g transform="translate(120 206) scale(.78)">
+    <g fill="#FFFDF8" stroke="#E7C6A0" stroke-width="2.6">
+      <ellipse cx="0" cy="-20" rx="12" ry="19"/>
+      <ellipse cx="18" cy="4" rx="19" ry="12" transform="rotate(30 18 4)"/>
+      <ellipse cx="-18" cy="4" rx="19" ry="12" transform="rotate(-30 -18 4)"/>
+      <ellipse cx="11" cy="20" rx="10" ry="16" transform="rotate(-35 11 20)"/>
+      <ellipse cx="-11" cy="20" rx="10" ry="16" transform="rotate(35 -11 20)"/>
+    </g>
+    <circle cy="2" r="7" fill="#F7CB72" stroke="#D2A23A" stroke-width="2"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M100 116c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M526 106c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="164" cy="94" r="5" fill="#F9C7C3"/>
+    <circle cx="510" cy="268" r="4" fill="#F7CB72"/>
+    <circle cx="92" cy="274" r="3.5" fill="#8FAE6B" opacity=".7"/>
+  </g>
+</svg>

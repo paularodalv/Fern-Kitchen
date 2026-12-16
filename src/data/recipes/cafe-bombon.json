@@ -1,0 +1,46 @@
+{
+  "id": "cafe-bombon",
+  "title": "Café bombón",
+  "subtitle": "El contraste dulce de la leche condensada con un café espresso intenso.",
+  "description": "El clásico valenciano en versión casera: una base generosa de leche condensada, café recién hecho y una capa de espuma cremosa. Se prepara en un momento y queda precioso en vaso de cristal.",
+  "category": "cafes",
+  "tags": ["Rápido", "Con café"],
+  "featured": true,
+  "image": "images/recipes/cafe-bombon.svg",
+  "imageAlt": "Ilustración de un vaso de café bombón con capas de leche condensada y café, granos de café y canela",
+  "rating": 4.8,
+  "timeMinutes": 8,
+  "difficulty": "Muy fácil",
+  "servings": 2,
+  "servingsLabel": "vasos",
+  "ingredients": [
+    { "name": "Café espresso", "amount": "2 tazas pequeñas", "icon": "coffee" },
+    { "name": "Leche condensada", "amount": "4 cucharadas", "icon": "milk" },
+    { "name": "Leche evaporada", "amount": "100 ml", "icon": "milk" },
+    { "name": "Canela en polvo", "amount": "1 pizca", "icon": "sugar" },
+    { "name": "Hielo", "amount": "Al gusto (opcional)", "icon": "bowl" }
+  ],
+  "steps": [
+    {
+      "title": "Prepara el café",
+      "text": "Prepara dos cafés espresso recién hechos y resérvalos calientes."
+    },
+    {
+      "title": "Monta la espuma",
+      "text": "Calienta la leche evaporada sin que llegue a hervir y bátela con unas varillas o con la espumadera de la cafetera hasta obtener espuma cremosa."
+    },
+    {
+      "title": "Monta el vaso",
+      "text": "Pon dos cucharadas de leche condensada en el fondo de cada vaso. Si te gusta frío, añade un par de hielos. Vierte el café despacio por el borde ayudándote de una cuchara para que quede en una capa separada."
+    },
+    {
+      "title": "Corona y sirve",
+      "text": "Termina con la espuma de leche evaporada y una pizca de canela en polvo. Sirve inmediatamente con una cucharilla larga."
+    }
+  ],
+  "notes": [
+    "Vierte el café muy despacio sobre la cuchilla de una cuchara para que no se mezcle con la leche condensada.",
+    "Para una versión más ligera, usa leche semidesnatada caliente en lugar de leche evaporada."
+  ],
+  "createdAt": "2026-12-16"
+}

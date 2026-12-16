@@ -1,0 +1,50 @@
+{
+  "id": "crema-pastelera",
+  "title": "Crema pastelera",
+  "subtitle": "La crema sedosa de toda la vida para rellenar tartas, pasteles y bizcochos.",
+  "description": "Una crema pastelera de verdad, con vainilla y un toque de piel de limón. El truco está en no dejar de remover y en cocerla lo suficiente para que pierda el sabor a harina cruda. Sirve como relleno o como base de otros postres.",
+  "category": "cremas",
+  "tags": ["Básica", "Para rellenar"],
+  "image": "images/recipes/crema-pastelera.svg",
+  "imageAlt": "Ilustración de un bol de crema pastelera amarilla con varillas, vaina de vainilla y flor",
+  "rating": 4.8,
+  "timeMinutes": 25,
+  "difficulty": "Media",
+  "servings": 1,
+  "servingsLabel": "bol grande",
+  "ingredients": [
+    { "name": "Leche entera", "amount": "500 ml", "icon": "milk" },
+    { "name": "Yemas de huevo", "amount": "4 unidades", "icon": "egg" },
+    { "name": "Azúcar", "amount": "110 g", "icon": "sugar" },
+    { "name": "Maicena", "amount": "40 g", "icon": "flour" },
+    { "name": "Vaina de vainilla", "amount": "1 unidad", "icon": "honey" },
+    { "name": "Piel de limón", "amount": "1 tira", "icon": "lemon" }
+  ],
+  "steps": [
+    {
+      "title": "Infusiona la leche",
+      "text": "Calienta la leche en un cazo con la vaina de vainilla abierta y la tira de piel de limón. Cuando empiece a humear, retira del fuego y deja infusionar cinco minutos."
+    },
+    {
+      "title": "Bate yemas y azúcar",
+      "text": "En un bol, bate las yemas con el azúcar hasta que la mezcla aclare y resulte espumosa. Tamiza la maicena encima y mezcla hasta que no queden grumos."
+    },
+    {
+      "title": "Integra la leche",
+      "text": "Retira la piel de limón y la vaina de la leche. Vierte un poco de leche templada sobre las yemas y remueve; después añade el resto poco a poco sin dejar de batir."
+    },
+    {
+      "title": "Cuece la crema",
+      "text": "Pasa de nuevo la mezcla al cazo y cocina a fuego medio-bajo sin dejar de remover con unas varillas. Cocina hasta que la crema empiece a burbujear despacio; entonces cuenta un minuto más y retira."
+    },
+    {
+      "title": "Enfría y tapa",
+      "text": "Vierte la crema en un bol amplio y cúbrela con film transparente a contacto para que no se forme costra. Déjala enfriar a temperatura ambiente y luego en la nevera al menos dos horas."
+    }
+  ],
+  "notes": [
+    "La maicena se integra mejor si la tamizas directamente sobre las yemas batidas.",
+    "Si la crema se corta, pásala por la batidora con un poco de leche fría hasta que vuelva a quedar lisa."
+  ],
+  "createdAt": "2026-12-16"
+}

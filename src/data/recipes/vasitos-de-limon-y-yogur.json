@@ -1,0 +1,46 @@
+{
+  "id": "vasitos-de-limon-y-yogur",
+  "title": "Vasitos de limón y yogur",
+  "subtitle": "Un postre fresco, ligero y cremoso sobre una base crujiente de galleta.",
+  "description": "Perfectos para terminar una comida con algo dulce sin pasarse. El contraste entre la crema de yogur y limón y la base de galleta los hace irresistibles, y se montan en cinco minutos. Solo necesitan un ratito de nevera.",
+  "category": "dulce",
+  "tags": ["Sin horno", "Refrescante"],
+  "image": "images/recipes/vasitos-limon.svg",
+  "imageAlt": "Ilustración de dos vasitos de crema de limón con base de galleta y rodajas de limón",
+  "rating": 4.7,
+  "timeMinutes": 20,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "servingsLabel": "vasos",
+  "ingredients": [
+    { "name": "Limones", "amount": "2 medianos", "icon": "lemon" },
+    { "name": "Yogur griego", "amount": "300 g", "icon": "bowl" },
+    { "name": "Nata para montar", "amount": "200 ml", "icon": "cream" },
+    { "name": "Azúcar glas", "amount": "50 g", "icon": "sugar" },
+    { "name": "Galletas", "amount": "100 g", "icon": "biscuit" },
+    { "name": "Mantequilla", "amount": "40 g", "icon": "butter" }
+  ],
+  "steps": [
+    {
+      "title": "Prepara la base crujiente",
+      "text": "Tritura las galletas y mézclalas con la mantequilla derretida. Reparte la mezcla en el fondo de cuatro vasos y presiona con el dorso de una cucharilla."
+    },
+    {
+      "title": "Aroma el yogur",
+      "text": "Ralla la piel de un limón y exprime los dos. Mezcla el yogur con la ralladura, dos cucharadas de zumo y la mitad del azúcar glas."
+    },
+    {
+      "title": "Monta la nata",
+      "text": "Monta la nata con el azúcar restante y incorpórala al yogur con movimientos suaves y envolventes para que no baje."
+    },
+    {
+      "title": "Monta los vasitos",
+      "text": "Reparte la crema sobre la base de galleta con una cuchara o manga pastelera. Refrigera al menos dos horas y decora con una rodaja fina de limón."
+    }
+  ],
+  "notes": [
+    "Lava bien los limones antes de rallar la piel, ya que ahí está gran parte del aroma.",
+    "Si te gusta el contraste dulce-ácido, añade una cucharadita de mermelada de limón en el fondo del vaso."
+  ],
+  "createdAt": "2026-12-16"
+}

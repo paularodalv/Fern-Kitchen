@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="vasitosTitle vasitosDesc">
+  <title id="vasitosTitle">Vasitos de limón y yogur</title>
+  <desc id="vasitosDesc">Ilustración de dos vasos de crema de limón con base de galleta, nata y rodajas de limón.</desc>
+  <defs>
+    <linearGradient id="lemonCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6D0"/>
+      <stop offset="1" stop-color="#FBE08A"/>
+    </linearGradient>
+    <clipPath id="glassClip">
+      <path d="M-72 0 L-52 204 Q-50 220 -34 220 H34 Q50 220 52 204 L72 0 Z"/>
+    </clipPath>
+    <g id="lemonGlass">
+      <!-- Cuerpo del vaso -->
+      <path d="M-72 0 L-52 204 Q-50 220 -34 220 H34 Q50 220 52 204 L72 0 Z" fill="#FFFDF8" fill-opacity=".6"/>
+      <g clip-path="url(#glassClip)">
+        <!-- Base de galleta -->
+        <rect x="-80" y="168" width="160" height="60" fill="#D9A45F"/>
+        <g fill="#B97F44">
+          <circle cx="-44" cy="184" r="4"/><circle cx="-12" cy="196" r="3.2"/><circle cx="22" cy="182" r="3.6"/>
+          <circle cx="42" cy="200" r="3"/><circle cx="-30" cy="208" r="2.6"/><circle cx="4" cy="176" r="2.4"/>
+        </g>
+        <g fill="#F2CE9B">
+          <circle cx="-24" cy="186" r="2"/><circle cx="34" cy="188" r="2"/><circle cx="-4" cy="208" r="2"/>
+        </g>
+        <!-- Crema de limón -->
+        <rect x="-80" y="70" width="160" height="102" fill="url(#lemonCream)"/>
+        <!-- Capa superior de yogur -->
+        <path d="M-80 76c18-9 34 6 52 1s36-10 54-2 28 5 36 1v-28h-142Z" fill="#FFF9E8"/>
+        <path d="M-80 76c18-9 34 6 52 1s36-10 54-2 28 5 36 1" fill="none" stroke="#F3DE9A" stroke-width="2.4"/>
+        <!-- Sombra interior -->
+        <rect x="30" y="0" width="50" height="230" fill="#FFFFFF" opacity=".14"/>
+      </g>
+      <!-- Brillo y contorno -->
+      <path d="M-56 18L-41 190" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+      <path d="M-72 0 L-52 204 Q-50 220 -34 220 H34 Q50 220 52 204 L72 0" fill="none" stroke="#6B4233" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="72" ry="14" fill="#FFFDF8" stroke="#6B4233" stroke-width="3"/>
+      <!-- Nata montada -->
+      <path d="M-48 8c-9-18 6-31 20-27 2-18 26-22 34-8 16-4 28 10 20 24-4 8-14 11-24 9-14 8-40 8-50 2Z" fill="#FFFDF8" stroke="#6B4233" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-24-10c2-7 8-10 15-9M4-18c3-4 8-5 12-3" fill="none" stroke="#EBD3BF" stroke-width="2.4" stroke-linecap="round"/>
+      <!-- Rodaja de limón -->
+      <g transform="translate(44 -20)">
+        <circle r="26" fill="#F9D76A" stroke="#D2A23A" stroke-width="2.6"/>
+        <circle r="20" fill="#FCEB9C"/>
+        <g fill="none" stroke="#E9C255" stroke-width="2" stroke-linecap="round">
+          <path d="M0 0 0-19M0 0 16-9M0 0 16 10M0 0 0 19M0 0-16 10M0 0-16-9"/>
+        </g>
+        <circle r="3" fill="#FFF6D0"/>
+      </g>
+      <!-- Hojita de menta -->
+      <path d="M-38-14c-10-10-10-22-6-30 10 4 18 12 20 24" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2.2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- Sombra y mantel -->
+  <ellipse cx="300" cy="426" rx="232" ry="26" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="410" rx="250" ry="40" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="406" rx="196" ry="28" fill="#FFF3E8"/>
+
+  <use href="#lemonGlass" transform="translate(216 172)"/>
+  <use href="#lemonGlass" transform="translate(408 206) scale(.86)"/>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M84 126c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M520 108c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <path d="M116 308c1.5 8 5 11.5 13 13-8 1.5-11.5 5-13 13-1.5-8-5-11.5-13-13 8-1.5 11.5-5 13-13Z" fill="#F29C96"/>
+    <path d="M526 318c1.5 8 5 11.5 13 13-8 1.5-11.5 5-13 13-1.5-8-5-11.5-13-13 8-1.5 11.5-5 13-13Z" fill="#F7CB72"/>
+    <circle cx="140" cy="96" r="5" fill="#F9C7C3"/>
+    <circle cx="482" cy="330" r="4" fill="#F9C7C3"/>
+    <circle cx="86" cy="228" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="514" cy="228" r="4" fill="#F7CB72"/>
+  </g>
+</svg>

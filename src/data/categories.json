@@ -1,0 +1,74 @@
+{
+  "items": [
+    {
+      "id": "dulce",
+      "name": "Dulce",
+      "description": "Tartas, galletas y caprichos para endulzar cualquier momento.",
+      "icon": "cake",
+      "accent": "pink"
+    },
+    {
+      "id": "salado",
+      "name": "Salado",
+      "description": "Tostadas, aperitivos y platos sencillos para el día a día.",
+      "icon": "toast",
+      "accent": "peach"
+    },
+    {
+      "id": "siropes",
+      "name": "Siropes",
+      "description": "Dulces líquidos para bañar tortitas, postres y bebidas.",
+      "icon": "honey",
+      "accent": "butter"
+    },
+    {
+      "id": "salsas",
+      "name": "Salsas",
+      "description": "Salsas caseras dulces y saladas para acompañar lo que más te guste.",
+      "icon": "sauce",
+      "accent": "berry"
+    },
+    {
+      "id": "cafes",
+      "name": "Cafés",
+      "description": "Cafés cremosos y combinaciones para despertar con calma.",
+      "icon": "coffee",
+      "accent": "cream"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "description": "Batidos, refrescos y bebidas caseras para cualquier hora.",
+      "icon": "drink",
+      "accent": "pink"
+    },
+    {
+      "id": "masas",
+      "name": "Masas",
+      "description": "Bases de pizza, panes y masas tiernas para hornear en casa.",
+      "icon": "bread",
+      "accent": "butter"
+    },
+    {
+      "id": "cremas",
+      "name": "Cremas y rellenos",
+      "description": "Cremas sedosas para rellenar tartas, pasteles y postres.",
+      "icon": "cream",
+      "accent": "peach"
+    },
+    {
+      "id": "desayunos",
+      "name": "Desayunos",
+      "description": "Ideas tiernas para empezar el día con buen sabor de boca.",
+      "icon": "croissant",
+      "accent": "cream"
+    },
+    {
+      "id": "otros",
+      "name": "Otros",
+      "description": "Recetas sorprendentes que no encajan en ninguna otra cesta.",
+      "icon": "otros",
+      "accent": "berry"
+    }
+  ]
+}

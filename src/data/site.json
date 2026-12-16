@@ -1,0 +1,60 @@
+{
+  "name": "Dulce Recetario",
+  "tagline": "Recetario digital personal",
+  "description": "Recetas fáciles y explicadas con calma para endulzar el día a día.",
+  "hero": {
+    "eyebrow": "Recetario digital personal",
+    "title": "Recetas con cariño para",
+    "titleAccent": "endulzar tu día a día",
+    "description": "Un cuaderno de cocina hecho a mano donde guardo mis recetas favoritas: dulces, desayunos, bebidas y pequeños caprichos explicados paso a paso, sin prisas.",
+    "primaryCta": {
+      "label": "Descubrir recetas",
+      "href": "#/recetas"
+    },
+    "secondaryCta": {
+      "label": "Ver categorías",
+      "href": "#/categorias"
+    },
+    "image": "images/recipes/tarta-fresas-chocolate.svg",
+    "imageAlt": "Ilustración de una tarta de chocolate cubierta de nata y fresas",
+    "badges": [
+      {
+        "icon": "heart",
+        "label": "Hecho en casa"
+      },
+      {
+        "icon": "clock",
+        "label": "Paso a paso"
+      }
+    ]
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Un cuaderno de cocina que crece contigo",
+    "paragraphs": [
+      "Me encanta cocinar sin prisas y apuntar cada receta que sale bien para volver a ella cuando apetece. Aquí no hay trucos imposibles: solo recetas probadas en casa, con ingredientes que se encuentran en cualquier supermercado y explicaciones que se leen como una conversación.",
+      "Cada ficha está guardada en su propio archivo de datos, así que añadir una receta nueva es tan sencillo como crear un JSON y una fotografía. El diseño se encarga del resto."
+    ],
+    "highlights": [
+      {
+        "icon": "bowl",
+        "title": "Ingredientes sencillos",
+        "text": "Listas claras y cantidades a la vista para que sepas exactamente qué necesitas antes de empezar."
+      },
+      {
+        "icon": "whisk",
+        "title": "Explicado con calma",
+        "text": "Pasos cortos y ordenados, con trucos pequeños que marcan la diferencia en el resultado."
+      },
+      {
+        "icon": "mobile",
+        "title": "Siempre a mano",
+        "text": "Diseño adaptable para consultar la receta desde el ordenador, la tablet o el móvil en la cocina."
+      }
+    ]
+  },
+  "footer": {
+    "message": "Hecho con cariño, harina y un poquito de chocolate.",
+    "note": "Web estática y personal. Sin cuentas, sin anuncios y sin distracciones."
+  }
+}

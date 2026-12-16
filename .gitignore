@@ -1,0 +1,15 @@
+# Dependencias
+node_modules/
+
+# Resultado de la compilación
+dist/
+
+# Archivos del sistema y del editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Registros
+*.log
+npm-debug.log*

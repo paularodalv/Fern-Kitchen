@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="salsaTitle salsaDesc">
+  <title id="salsaTitle">Salsa de chocolate caliente</title>
+  <desc id="salsaDesc">Ilustración de un bol de salsa de chocolate brillante con una cuchara de madera y trozos de chocolate alrededor.</desc>
+  <defs>
+    <radialGradient id="chocoSauce" cx=".42" cy=".32" r=".8">
+      <stop offset="0" stop-color="#9A644B"/>
+      <stop offset=".55" stop-color="#703F2B"/>
+      <stop offset="1" stop-color="#4A281C"/>
+    </radialGradient>
+    <linearGradient id="bowlG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F6E2CF"/>
+    </linearGradient>
+    <linearGradient id="barG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5843"/>
+      <stop offset="1" stop-color="#5A3425"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="300" cy="424" rx="220" ry="28" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="410" rx="242" ry="38" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="406" rx="190" ry="28" fill="#FFF3E8"/>
+
+  <!-- Cuchara de madera -->
+  <g transform="rotate(28 400 190)">
+    <rect x="392" y="52" width="16" height="220" rx="8" fill="#D9A45F" stroke="#B77A3E" stroke-width="3"/>
+    <path d="M392 60v140" stroke="#F2CE9B" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+    <ellipse cx="400" cy="272" rx="34" ry="46" fill="#D9A45F" stroke="#B77A3E" stroke-width="3.4"/>
+    <ellipse cx="400" cy="276" rx="23" ry="33" fill="#703F2B"/>
+    <ellipse cx="393" cy="266" rx="7" ry="11" fill="#A56A50" opacity=".7" transform="rotate(-15 393 266)"/>
+  </g>
+
+  <!-- Bol -->
+  <path d="M122 240c0 88 58 156 178 156s178-68 178-156H122Z" fill="url(#bowlG)" stroke="#6B4233" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M150 292c22 52 76 82 150 82s128-30 150-82" fill="none" stroke="#F6B5AE" stroke-width="8" opacity=".55"/>
+  <ellipse cx="300" cy="240" rx="178" ry="54" fill="#FFFDF8" stroke="#6B4233" stroke-width="4"/>
+  <ellipse cx="300" cy="242" rx="158" ry="44" fill="url(#chocoSauce)"/>
+  <!-- Remolino y brillos -->
+  <path d="M172 238c24-24 76-36 128-34 48 2 92 16 116 34" fill="none" stroke="#B77A5C" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+  <path d="M206 226c26-14 68-22 110-18" fill="none" stroke="#E7B89A" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="242" cy="220" rx="36" ry="9" fill="#FFF3E2" opacity=".35" transform="rotate(-8 242 220)"/>
+  <!-- Chorrito cayendo de la cuchara -->
+  <path d="M356 254c2 22-12 34-6 52 4 12 16 10 18-2 2-14-6-22-4-40" fill="url(#chocoSauce)" stroke="#4A281C" stroke-width="2.4" opacity=".95"/>
+  <circle cx="366" cy="318" r="7" fill="#703F2B"/>
+
+  <!-- Trozos de chocolate -->
+  <g transform="translate(470 346) rotate(14)">
+    <rect x="-48" y="-26" width="96" height="52" rx="8" fill="url(#barG)" stroke="#4A281C" stroke-width="3.4"/>
+    <path d="M-24-26v52M0-26v52M24-26v52M-48 0h96" stroke="#4A281C" stroke-width="2.6" opacity=".65"/>
+    <rect x="-40" y="-20" width="20" height="14" rx="3" fill="#B77A5C" opacity=".35"/>
+  </g>
+  <g transform="translate(112 342) rotate(-16)">
+    <rect x="-38" y="-22" width="76" height="44" rx="8" fill="url(#barG)" stroke="#4A281C" stroke-width="3.4"/>
+    <path d="M-12-22v44M14-22v44M-38 0h76" stroke="#4A281C" stroke-width="2.6" opacity=".65"/>
+    <rect x="-30" y="-16" width="16" height="11" rx="3" fill="#B77A5C" opacity=".35"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M96 130c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M516 114c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="158" cy="98" r="5" fill="#F9C7C3"/>
+    <circle cx="500" cy="256" r="4" fill="#F7CB72"/>
+    <circle cx="92" cy="268" r="3.5" fill="#8FAE6B" opacity=".7"/>
+  </g>
+</svg>

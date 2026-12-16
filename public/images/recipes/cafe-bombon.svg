@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="cafeTitle cafeDesc">
+  <title id="cafeTitle">Café bombón</title>
+  <desc id="cafeDesc">Ilustración de un vaso alto de café bombón con capas de leche condensada, café y espuma, con granos de café y canela.</desc>
+  <defs>
+    <linearGradient id="coffeeG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A644B"/>
+      <stop offset="1" stop-color="#5A3425"/>
+    </linearGradient>
+    <linearGradient id="milkG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF6DF"/>
+      <stop offset="1" stop-color="#F4D9A8"/>
+    </linearGradient>
+    <linearGradient id="foamG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F6DFC2"/>
+    </linearGradient>
+    <clipPath id="glassClip">
+      <path d="M206 108h188l-22 262c-2 20-18 32-38 32h-68c-20 0-36-12-38-32L206 108Z"/>
+    </clipPath>
+  </defs>
+
+  <ellipse cx="300" cy="428" rx="212" ry="28" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="414" rx="236" ry="36" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="410" rx="144" ry="22" fill="#FFF3E8"/>
+  <path d="M134 404c0 18 72 34 166 34s166-16 166-34v-6H134v6Z" fill="#FFFFFF" stroke="#E7C6A0" stroke-width="3"/>
+
+  <!-- Capas del café -->
+  <path d="M206 108h188l-22 262c-2 20-18 32-38 32h-68c-20 0-36-12-38-32L206 108Z" fill="#FFFDF8" fill-opacity=".7"/>
+  <g clip-path="url(#glassClip)">
+    <!-- Leche condensada -->
+    <rect x="190" y="300" width="220" height="120" fill="url(#milkG)"/>
+    <!-- Café -->
+    <rect x="190" y="146" width="220" height="160" fill="url(#coffeeG)"/>
+    <!-- Espuma -->
+    <path d="M190 150c30-18 66 8 104 2s74-18 116-4v-60H190Z" fill="url(#foamG)"/>
+    <path d="M190 150c30-18 66 8 104 2s74-18 116-4" fill="none" stroke="#E7C6A0" stroke-width="4"/>
+    <!-- Remolino de mezcla -->
+    <path d="M208 298c32-12 62 8 96 2s62-14 90-2" fill="none" stroke="#EBC9A2" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    <!-- Sombra interior -->
+    <rect x="346" y="100" width="70" height="320" fill="#FFFFFF" opacity=".14"/>
+  </g>
+
+  <!-- Brillo y contorno del vaso -->
+  <path d="M232 142 250 380" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity=".72"/>
+  <path d="M384 152 371 340" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+  <path d="M206 108h188l-22 262c-2 20-18 32-38 32h-68c-20 0-36-12-38-32L206 108Z" fill="none" stroke="#6B4233" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="300" cy="108" rx="94" ry="20" fill="#FFFDF8" stroke="#6B4233" stroke-width="4"/>
+
+  <!-- Nata y canela -->
+  <path d="M244 100c-8-22 8-40 30-36 2-20 32-28 48-12 20-8 42 8 38 28 16 8 10 30-10 34-34 8-80 6-106-14Z" fill="url(#foamG)" stroke="#6B4233" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M270 78c4-8 12-12 20-11M312 64c6-4 12-4 18-1" fill="none" stroke="#EBD3BF" stroke-width="3.4" stroke-linecap="round"/>
+  <g fill="#B77A3E">
+    <circle cx="276" cy="86" r="2.4"/><circle cx="294" cy="76" r="2"/><circle cx="312" cy="84" r="2.4"/><circle cx="330" cy="74" r="2"/><circle cx="344" cy="88" r="2.2"/>
+  </g>
+
+  <!-- Granos de café -->
+  <g fill="#7A4A36" stroke="#4A281C" stroke-width="2.6">
+    <g transform="translate(134 386) rotate(-24)">
+      <ellipse rx="24" ry="16"/><path d="M-16 0c8-8 24-8 32 0" fill="none" stroke="#C79D89" stroke-width="3"/>
+    </g>
+    <g transform="translate(466 388) rotate(20)">
+      <ellipse rx="24" ry="16"/><path d="M-16 0c8-8 24-8 32 0" fill="none" stroke="#C79D89" stroke-width="3"/>
+    </g>
+    <g transform="translate(432 364) rotate(-10) scale(.82)">
+      <ellipse rx="24" ry="16"/><path d="M-16 0c8-8 24-8 32 0" fill="none" stroke="#C79D89" stroke-width="3"/>
+    </g>
+  </g>
+
+  <!-- Ramita de canela -->
+  <g transform="translate(118 300) rotate(-24)">
+    <rect x="-14" y="-64" width="28" height="150" rx="12" fill="#C98A56" stroke="#8B5A34" stroke-width="3.4"/>
+    <path d="M-4-56v128M6-62v140" fill="none" stroke="#E7B27A" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <ellipse cx="0" cy="-64" rx="14" ry="7" fill="#EBC08A" stroke="#8B5A34" stroke-width="3"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M102 148c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M506 134c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="156" cy="100" r="5" fill="#F9C7C3"/>
+    <circle cx="498" cy="258" r="4" fill="#F7CB72"/>
+    <circle cx="96" cy="256" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="536" cy="342" r="4" fill="#F9C7C3"/>
+  </g>
+</svg>

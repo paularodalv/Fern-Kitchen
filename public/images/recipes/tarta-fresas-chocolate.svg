@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="tartaTitle tartaDesc">
+  <title id="tartaTitle">Tarta de fresas y chocolate</title>
+  <desc id="tartaDesc">Ilustración de una tarta de chocolate con baño de nata y fresas frescas sobre un plato.</desc>
+  <defs>
+    <linearGradient id="choco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5843"/>
+      <stop offset=".55" stop-color="#6B4233"/>
+      <stop offset="1" stop-color="#573326"/>
+    </linearGradient>
+    <linearGradient id="creamG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFBF3"/>
+      <stop offset="1" stop-color="#F8E2C6"/>
+    </linearGradient>
+    <linearGradient id="berryG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F26B62"/>
+      <stop offset="1" stop-color="#D8453F"/>
+    </linearGradient>
+    <g id="strawberry">
+      <path d="M0 38C-27 28-37 6-32-13c4-16 20-21 32-13 12-8 28-3 32 13 5 19-5 41-32 51Z" fill="url(#berryG)" stroke="#C7443E" stroke-width="2.5" stroke-linejoin="round"/>
+      <g fill="#FFE7C4">
+        <ellipse cx="-14" cy="-2" rx="1.7" ry="2.4"/>
+        <ellipse cx="-20" cy="12" rx="1.7" ry="2.4"/>
+        <ellipse cx="-7" cy="17" rx="1.7" ry="2.4"/>
+        <ellipse cx="4" cy="23" rx="1.7" ry="2.4"/>
+        <ellipse cx="12" cy="8" rx="1.7" ry="2.4"/>
+        <ellipse cx="18" cy="-4" rx="1.7" ry="2.4"/>
+        <ellipse cx="4" cy="-8" rx="1.7" ry="2.4"/>
+        <ellipse cx="-4" cy="5" rx="1.7" ry="2.4"/>
+      </g>
+      <path d="M-24 4c2 10 8 18 16 24" fill="none" stroke="#FF9A90" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+      <path d="M-2-26c-4-8-14-12-24-11 3 8 9 13 18 15-9 1-16 5-21 12 9 2 19 0 26-6 7 6 17 8 26 6-5-7-12-11-21-12 9-2 15-7 18-15-10-1-20 3-24 11Z" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M0-24v-10" stroke="#6E8E4E" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Sombra y plato -->
+  <ellipse cx="300" cy="412" rx="220" ry="30" fill="#D9A98F" opacity=".35"/>
+  <ellipse cx="300" cy="396" rx="228" ry="36" fill="#EBCDBB" opacity=".6"/>
+  <ellipse cx="300" cy="388" rx="228" ry="36" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="386" rx="180" ry="24" fill="#FFF1E4"/>
+
+  <!-- Cuerpo de chocolate -->
+  <path d="M135 198 L135 346 A165 54 0 0 0 465 346 L465 198 Z" fill="url(#choco)"/>
+  <g fill="#4E2E23" opacity=".25">
+    <circle cx="170" cy="322" r="2"/><circle cx="192" cy="340" r="1.5"/><circle cx="212" cy="302" r="2.2"/>
+    <circle cx="222" cy="360" r="2.5"/><circle cx="246" cy="291" r="1.5"/><circle cx="252" cy="374" r="2"/>
+    <circle cx="286" cy="367" r="2.2"/><circle cx="297" cy="330" r="1.5"/><circle cx="322" cy="379" r="2"/>
+    <circle cx="337" cy="301" r="1.8"/><circle cx="362" cy="360" r="2.2"/><circle cx="380" cy="293" r="1.5"/>
+    <circle cx="397" cy="374" r="2"/><circle cx="421" cy="331" r="2"/><circle cx="432" cy="358" r="1.5"/>
+    <circle cx="446" cy="300" r="1.8"/>
+  </g>
+  <g fill="#C98A6E" opacity=".28">
+    <circle cx="182" cy="300" r="1.6"/><circle cx="236" cy="342" r="1.6"/><circle cx="270" cy="318" r="1.4"/>
+    <circle cx="310" cy="352" r="1.6"/><circle cx="350" cy="328" r="1.4"/><circle cx="410" cy="350" r="1.6"/>
+  </g>
+
+  <!-- Baño de nata y gotas -->
+  <g fill="url(#creamG)">
+    <path d="M159 192h18v98a9 9 0 0 1-18 0Z"/>
+    <path d="M203 206h20v76a10 10 0 0 1-20 0Z"/>
+    <path d="M251 213h22v120a11 11 0 0 1-22 0Z"/>
+    <path d="M304 214h24v144a12 12 0 0 1-24 0Z"/>
+    <path d="M360 209h18v86a9 9 0 0 1-18 0Z"/>
+    <path d="M404 199h20v120a10 10 0 0 1-20 0Z"/>
+    <path d="M440 184h14v78a7 7 0 0 1-14 0Z"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity=".6">
+    <path d="M168 238v34"/><path d="M213 252v18"/><path d="M262 260v44"/>
+    <path d="M316 262v62"/><path d="M369 256v22"/><path d="M414 246v46"/><path d="M447 230v18"/>
+  </g>
+  <ellipse cx="300" cy="198" rx="165" ry="54" fill="url(#creamG)" stroke="#EBCFB0" stroke-width="2.5"/>
+
+  <!-- Nubes de nata -->
+  <g fill="#FFFDF8" stroke="#F0D8BE" stroke-width="2">
+    <ellipse cx="192" cy="212" rx="30" ry="12"/>
+    <ellipse cx="300" cy="218" rx="42" ry="15"/>
+    <ellipse cx="408" cy="212" rx="30" ry="12"/>
+  </g>
+
+  <!-- Fresas -->
+  <use href="#strawberry" transform="translate(215 160) rotate(-16) scale(1)"/>
+  <use href="#strawberry" transform="translate(300 134) rotate(2) scale(1.05)"/>
+  <use href="#strawberry" transform="translate(386 160) rotate(16) scale(1)"/>
+  <use href="#strawberry" transform="translate(256 194) rotate(-28) scale(.8)"/>
+  <use href="#strawberry" transform="translate(344 194) rotate(24) scale(.84)"/>
+
+  <!-- Hoja de menta -->
+  <path d="M436 150c10-16 26-22 42-20-4 15-17 26-34 28" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M440 154c9-9 20-15 32-18" fill="none" stroke="#6E8E4E" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Brillos y confeti -->
+  <g>
+    <path d="M84 128c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M512 96c2 12 7.5 17.5 19.5 19.5-12 2-17.5 7.5-19.5 19.5-2-12-7.5-17.5-19.5-19.5 12-2 17.5-7.5 19.5-19.5Z" fill="#F29C96"/>
+    <path d="M508 300c1.5 9 5.5 13 14.5 14.5-9 1.5-13 5.5-14.5 14.5-1.5-9-5.5-13-14.5-14.5 9-1.5 13-5.5 14.5-14.5Z" fill="#F7CB72"/>
+    <path d="M92 320c1.5 9 5.5 13 14.5 14.5-9 1.5-13 5.5-14.5 14.5-1.5-9-5.5-13-14.5-14.5 9-1.5 13-5.5 14.5-14.5Z" fill="#F29C96"/>
+    <circle cx="128" cy="110" r="5" fill="#F9C7C3"/>
+    <circle cx="478" cy="360" r="4" fill="#F7CB72"/>
+    <circle cx="110" cy="270" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="505" cy="214" r="4" fill="#F9C7C3"/>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="popTitle popDesc">
+  <title id="popTitle">Palomitas caramelizadas</title>
+  <desc id="popDesc">Ilustración de un cubo de palomitas caramelizadas doradas con granos de maíz y palomitas sueltas alrededor.</desc>
+  <defs>
+    <linearGradient id="bucketG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#FBE3D6"/>
+    </linearGradient>
+    <linearGradient id="popG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCE7AE"/>
+      <stop offset="1" stop-color="#EFBD58"/>
+    </linearGradient>
+    <clipPath id="bucketClip">
+      <path d="M212 232h176l-26 184c-2 12-12 20-24 20H262c-12 0-22-8-24-20L212 232Z"/>
+    </clipPath>
+    <g id="pop">
+      <path d="M-30 4c-12-14-4-32 12-30 2-16 24-22 36-10 16-8 34 4 32 22 12 10 6 30-10 32-8 8-22 8-30 0-12 6-28 0-32-10-4 0-6-2-8-4Z" fill="url(#popG)" stroke="#B77A3E" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M-14-14c4-6 12-8 18-6M12-12c6-4 14-2 18 2" fill="none" stroke="#FFF3D0" stroke-width="3.4" stroke-linecap="round" opacity=".8"/>
+      <path d="M-6 12c8 4 18 4 26 0" fill="none" stroke="#D99A3E" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    </g>
+  </defs>
+
+  <ellipse cx="300" cy="424" rx="216" ry="28" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="410" rx="240" ry="37" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="406" rx="184" ry="26" fill="#FFF3E8"/>
+
+  <!-- Palomitas del fondo (detrás del cubo) -->
+  <use href="#pop" transform="translate(226 206) rotate(-18) scale(1.12)"/>
+  <use href="#pop" transform="translate(374 204) rotate(16) scale(1.1)"/>
+  <use href="#pop" transform="translate(300 164) rotate(4) scale(1.22)"/>
+  <use href="#pop" transform="translate(258 160) rotate(-10) scale(.94)"/>
+  <use href="#pop" transform="translate(344 158) rotate(12) scale(.96)"/>
+  <use href="#pop" transform="translate(300 214) rotate(-6) scale(1.16)"/>
+  <use href="#pop" transform="translate(200 248) rotate(-24) scale(.9)"/>
+  <use href="#pop" transform="translate(402 248) rotate(22) scale(.92)"/>
+
+  <!-- Cubo -->
+  <path d="M212 232h176l-26 184c-2 12-12 20-24 20H262c-12 0-22-8-24-20L212 232Z" fill="url(#bucketG)"/>
+  <g clip-path="url(#bucketClip)">
+    <g fill="#F6A5A0" opacity=".85">
+      <rect x="216" y="220" width="26" height="240"/>
+      <rect x="272" y="220" width="26" height="240"/>
+      <rect x="328" y="220" width="26" height="240"/>
+      <rect x="378" y="220" width="22" height="240" transform="skewX(-4)"/>
+    </g>
+    <rect x="200" y="232" width="200" height="26" fill="#FBD1CC"/>
+    <path d="M212 232h176l-3 22H215l-3-22Z" fill="#FFF3E2" stroke="#6B4233" stroke-width="3.4"/>
+    <circle cx="300" cy="336" r="38" fill="#FFF8EC" stroke="#6B4233" stroke-width="3.4"/>
+    <path d="M300 314c8 6 14 14 14 24s-6 18-14 22c-8-4-14-12-14-22s6-18 14-24Z" fill="#F7CB72" stroke="#B77A3E" stroke-width="3"/>
+    <path d="M286 338c6 4 22 4 28 0" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M212 232h176l-26 184c-2 12-12 20-24 20H262c-12 0-22-8-24-20L212 232Z" fill="none" stroke="#6B4233" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M236 252 254 414" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+
+  <!-- Palomitas delanteras -->
+  <use href="#pop" transform="translate(252 224) rotate(-16) scale(.9)"/>
+  <use href="#pop" transform="translate(346 224) rotate(14) scale(.92)"/>
+  <use href="#pop" transform="translate(300 230) rotate(-2) scale(1.02)"/>
+
+  <!-- Palomitas sueltas y granos -->
+  <use href="#pop" transform="translate(136 368) rotate(-28) scale(.72)"/>
+  <use href="#pop" transform="translate(156 394) rotate(10) scale(.6)"/>
+  <use href="#pop" transform="translate(474 366) rotate(24) scale(.74)"/>
+  <use href="#pop" transform="translate(450 394) rotate(-8) scale(.58)"/>
+  <g fill="#E9AE4A" stroke="#B77A3E" stroke-width="2.6">
+    <ellipse cx="108" cy="400" rx="10" ry="7" transform="rotate(-24 108 400)"/>
+    <ellipse cx="500" cy="404" rx="10" ry="7" transform="rotate(20 500 404)"/>
+    <ellipse cx="424" cy="414" rx="9" ry="6" transform="rotate(-12 424 414)"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M92 128c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M520 122c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="154" cy="98" r="5" fill="#F9C7C3"/>
+    <circle cx="514" cy="238" r="4" fill="#F7CB72"/>
+    <circle cx="96" cy="256" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="518" cy="320" r="4" fill="#F9C7C3"/>
+  </g>
+</svg>

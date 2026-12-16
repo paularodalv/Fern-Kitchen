@@ -1,0 +1,40 @@
+{
+  "id": "salsa-de-chocolate-caliente",
+  "title": "Salsa de chocolate caliente",
+  "subtitle": "Una salsa brillante y sedosa para bañar frutas, tartas, helados o tortitas.",
+  "description": "Con tres ingredientes y diez minutos tienes una salsa de chocolate intensa que se vierte en hilo. La pequeña pizca de sal realza el cacao y la mantequilla le da ese brillo de pastelería.",
+  "category": "salsas",
+  "tags": ["Sin horno", "Para postres"],
+  "image": "images/recipes/salsa-chocolate.svg",
+  "imageAlt": "Ilustración de un bol de salsa de chocolate brillante con una cuchara y trozos de chocolate",
+  "rating": 4.7,
+  "timeMinutes": 10,
+  "difficulty": "Muy fácil",
+  "servings": 4,
+  "servingsLabel": "raciones",
+  "ingredients": [
+    { "name": "Chocolate negro 70 %", "amount": "150 g", "icon": "chocolate" },
+    { "name": "Nata líquida", "amount": "150 ml", "icon": "cream" },
+    { "name": "Mantequilla", "amount": "20 g", "icon": "butter" },
+    { "name": "Sal", "amount": "1 pizca", "icon": "sugar" }
+  ],
+  "steps": [
+    {
+      "title": "Calienta la nata",
+      "text": "Pon la nata en un cazo a fuego medio hasta que empiece a humear y aparezcan pequeñas burbujas en los bordes. No dejes que hierva fuerte."
+    },
+    {
+      "title": "Funde el chocolate",
+      "text": "Retira del fuego, añade el chocolate troceado y espera un minuto. Remueve despacio con una espátula desde el centro hasta que quede una crema lisa y brillante."
+    },
+    {
+      "title": "Termina la salsa",
+      "text": "Incorpora la mantequilla y la pizca de sal y remueve hasta integrarlas. Sirve tibia o guarda en un tarro en la nevera y calienta al baño maría cuando la necesites."
+    }
+  ],
+  "notes": [
+    "Si te queda demasiado espesa, añade una cucharada de nata caliente; si está muy líquida, un trocito más de chocolate.",
+    "Aguanta hasta una semana en la nevera y se vuelve a derretir perfectamente al calor suave."
+  ],
+  "createdAt": "2026-12-16"
+}

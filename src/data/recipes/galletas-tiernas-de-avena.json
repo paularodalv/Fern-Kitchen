@@ -1,0 +1,52 @@
+{
+  "id": "galletas-tiernas-de-avena",
+  "title": "Galletas tiernas de avena",
+  "subtitle": "Crujientes por fuera, jugosas por dentro y con un aroma suave a miel y canela.",
+  "description": "Son las galletas de toda la vida, con copos de avena que les dan un centro tierno y mucho carácter. Se preparan en un bol y en menos de media hora tienes la cocina oliendo a desayuno de fin de semana.",
+  "category": "desayunos",
+  "tags": ["Fáciles", "Con avena"],
+  "featured": true,
+  "image": "images/recipes/galletas-avena.svg",
+  "imageAlt": "Ilustración de varias galletas de avena doradas con chips de chocolate",
+  "rating": 4.6,
+  "timeMinutes": 25,
+  "difficulty": "Fácil",
+  "servings": 12,
+  "servingsLabel": "galletas",
+  "ingredients": [
+    { "name": "Copos de avena", "amount": "150 g", "icon": "oats" },
+    { "name": "Harina integral", "amount": "120 g", "icon": "flour" },
+    { "name": "Mantequilla", "amount": "100 g", "icon": "butter" },
+    { "name": "Azúcar moreno", "amount": "80 g", "icon": "sugar" },
+    { "name": "Huevo", "amount": "1 grande", "icon": "egg" },
+    { "name": "Miel", "amount": "2 cucharadas", "icon": "honey" },
+    { "name": "Pasas", "amount": "60 g", "icon": "bowl" }
+  ],
+  "steps": [
+    {
+      "title": "Precalienta el horno",
+      "text": "Calienta el horno a 180 °C con calor arriba y abajo y prepara una bandeja con papel de hornear."
+    },
+    {
+      "title": "Mezcla los ingredientes húmedos",
+      "text": "Bate la mantequilla ablandada con el azúcar moreno hasta que quede cremosa. Añade el huevo y la miel y mezcla hasta integrar."
+    },
+    {
+      "title": "Incorpora los secos",
+      "text": "Agrega la harina, los copos de avena y las pasas. Remueve con una espátula hasta formar una masa que se pueda coger con las manos."
+    },
+    {
+      "title": "Forma las galletas",
+      "text": "Haz bolitas del tamaño de una nuez, colócalas separadas en la bandeja y aplánalas ligeramente con la palma de la mano."
+    },
+    {
+      "title": "Hornea y deja enfriar",
+      "text": "Hornea entre 12 y 15 minutos, hasta que los bordes estén dorados. Deja enfriar cinco minutos en la bandeja antes de pasarlas a una rejilla."
+    }
+  ],
+  "notes": [
+    "Si la masa te parece demasiado seca, añade una cucharada de leche; si está muy pegajosa, un poco más de harina.",
+    "Se conservan tiernas hasta cinco días en un tarro hermético."
+  ],
+  "createdAt": "2026-12-16"
+}

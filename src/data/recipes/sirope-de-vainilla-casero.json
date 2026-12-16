@@ -1,0 +1,44 @@
+{
+  "id": "sirope-de-vainilla-casero",
+  "title": "Sirope de vainilla casero",
+  "subtitle": "Un sirope dorado y aromático para tortitas, cafés, batidos y postres.",
+  "description": "Se prepara con tres ingredientes y dura semanas en la nevera. Las vainas de vainilla infusionan el almíbar mientras se cocina, así que la cocina entera huele a repostería. Ideal para bañar tortitas o endulzar un café.",
+  "category": "siropes",
+  "tags": ["Sin horno", "Básico"],
+  "image": "images/recipes/sirope-vainilla.svg",
+  "imageAlt": "Ilustración de una botella de sirope de vainilla dorado con vainas y flores de vainilla",
+  "rating": 4.5,
+  "timeMinutes": 20,
+  "difficulty": "Muy fácil",
+  "servings": 1,
+  "servingsLabel": "tarro",
+  "ingredients": [
+    { "name": "Azúcar blanco", "amount": "200 g", "icon": "sugar" },
+    { "name": "Agua", "amount": "150 ml", "icon": "milk" },
+    { "name": "Vainas de vainilla", "amount": "2 unidades", "icon": "honey" },
+    { "name": "Miel", "amount": "1 cucharada", "icon": "honey" }
+  ],
+  "steps": [
+    {
+      "title": "Abre las vainas",
+      "text": "Abre las vainas de vainilla a lo largo con la punta de un cuchillo y raspa las semillas con el dorso de la hoja."
+    },
+    {
+      "title": "Prepara el almíbar",
+      "text": "Pon en un cazo el agua, el azúcar y la miel a fuego medio. Remueve hasta que el azúcar se disuelva y deja que empiece a hervir."
+    },
+    {
+      "title": "Infusiona la vainilla",
+      "text": "Añade las semillas y las vainas al cazo. Baja el fuego y cuece entre ocho y diez minutos sin remover hasta que espese ligeramente."
+    },
+    {
+      "title": "Cuela y envasa",
+      "text": "Retira las vainas (puedes enjuagarlas y guardarlas para otra vez). Cuela el sirope en un tarro limpio y deja enfriar antes de tapar. Guarda en la nevera."
+    }
+  ],
+  "notes": [
+    "El sirope espesa más al enfriarse, así que retíralo del fuego cuando todavía parezca un poco líquido.",
+    "Se conserva hasta un mes en la nevera en un tarro bien cerrado."
+  ],
+  "createdAt": "2026-12-16"
+}

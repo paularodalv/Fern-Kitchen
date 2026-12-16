@@ -1,0 +1,406 @@
+/* ==========================================================================
+   Página de receta individual
+   ========================================================================== */
+.recipe-hero {
+  position: relative;
+  padding-top: clamp(0.75rem, 2vw, 1.25rem);
+  padding-bottom: 1rem;
+  border-radius: 0 0 50% 50% / 0 0 clamp(2.25rem, 5vw, 4rem) clamp(2.25rem, 5vw, 4rem);
+  background:
+    radial-gradient(560px 300px at 82% 8%, rgba(255, 236, 222, 0.85), transparent 70%),
+    linear-gradient(165deg, #ffe3d1 0%, #fbcfc7 60%, #f9c7c1 100%);
+}
+
+.recipe-hero__top {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.round-btn {
+  display: grid;
+  place-items: center;
+  width: 3.1rem;
+  height: 3.1rem;
+  flex: none;
+  border-radius: 50%;
+  background: linear-gradient(150deg, #ea6d63, #d9524a);
+  color: var(--white);
+  box-shadow:
+    0 14px 24px -14px rgba(201, 70, 63, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.round-btn:hover {
+  transform: translateX(-3px);
+}
+
+.round-btn:active {
+  transform: scale(0.96);
+}
+
+.round-btn .icon-svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
+
+.recipe-hero__figure {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  margin-top: clamp(0.25rem, 1.5vw, 1rem);
+  margin-bottom: clamp(-4rem, -6vw, -2.5rem);
+}
+
+.recipe-hero__blob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(74vw, 24rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 36% 30%, rgba(255, 255, 255, 0.9), rgba(255, 245, 236, 0.6) 55%, rgba(255, 236, 224, 0.28) 76%);
+  box-shadow: 0 30px 50px -40px rgba(107, 66, 51, 0.4);
+  transform: translate(-50%, -50%);
+}
+
+.recipe-hero__img {
+  position: relative;
+  width: min(86vw, 29rem);
+  filter: drop-shadow(0 26px 26px rgba(107, 66, 51, 0.22));
+}
+
+.recipe__body {
+  position: relative;
+  z-index: 3;
+  padding-top: clamp(3.25rem, 6vw, 4.5rem);
+}
+
+/* Introducción ------------------------------------------------------------ */
+.recipe__intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+  max-width: 50rem;
+  margin: 0 auto clamp(1.75rem, 3.5vw, 2.5rem);
+  text-align: center;
+}
+
+.recipe__title {
+  color: var(--strawberry-500);
+  font-size: clamp(2rem, 4.6vw, 3.35rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.recipe__subtitle {
+  max-width: 39rem;
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.4vw, 1.1rem);
+  line-height: 1.65;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.tag {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid rgba(228, 87, 79, 0.15);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--strawberry-600);
+  font-size: 0.77rem;
+  font-weight: 800;
+}
+
+.recipe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem 1.6rem;
+  margin-top: 0.35rem;
+  padding: 0.85rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  border-radius: 1.85rem;
+  background: rgba(255, 253, 250, 0.84);
+  color: var(--chocolate-600);
+  font-size: 0.9rem;
+  font-weight: 800;
+  box-shadow: 0 16px 30px -28px rgba(107, 66, 51, 0.55);
+}
+
+.recipe-meta__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
+
+.recipe-meta__item .icon-svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  color: var(--strawberry-500);
+}
+
+.recipe-meta__item--rating .icon-svg {
+  color: var(--butter-500);
+}
+
+.recipe-meta__value {
+  color: var(--chocolate-700);
+  font-weight: 800;
+}
+
+/* Paneles ----------------------------------------------------------------- */
+.recipe-panel {
+  padding: clamp(1.25rem, 3vw, 2.15rem);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-radius: clamp(1.5rem, 3vw, 2.25rem);
+  background: rgba(255, 253, 250, 0.84);
+  box-shadow: 0 26px 50px -44px rgba(107, 66, 51, 0.5);
+}
+
+.recipe-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.recipe-panel__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.recipe-panel__title::before {
+  content: '';
+  display: inline-block;
+  width: 0.42rem;
+  height: 1.2em;
+  border-radius: var(--radius-pill);
+  background: var(--strawberry-400);
+}
+
+.recipe-panel__lead {
+  margin-bottom: 1.5rem;
+  color: var(--color-muted);
+  line-height: 1.72;
+}
+
+/* Elaboración ------------------------------------------------------------- */
+.recipe__columns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 0.85fr);
+  align-items: start;
+  gap: clamp(1.1rem, 2.4vw, 1.65rem);
+  margin-top: clamp(1.1rem, 2.4vw, 1.65rem);
+}
+
+.step-list {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.step {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.step:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  top: 2.9rem;
+  bottom: -1.4rem;
+  left: 1.35rem;
+  width: 2px;
+  transform: translateX(-50%);
+  background: repeating-linear-gradient(to bottom, var(--peach-300) 0 5px, transparent 5px 10px);
+  opacity: 0.8;
+}
+
+.step__number {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.7rem;
+  height: 2.7rem;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f08a7f, #d9534b);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow:
+    0 12px 18px -12px rgba(201, 70, 63, 0.85),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.step__content {
+  padding-top: 0.18rem;
+}
+
+.step__title {
+  font-size: 1.12rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.step__text {
+  margin-top: 0.3rem;
+  color: var(--color-muted);
+  font-size: 0.97rem;
+  line-height: 1.72;
+}
+
+/* Columna lateral --------------------------------------------------------- */
+.recipe__aside {
+  position: sticky;
+  top: calc(var(--header-height) + 1.25rem);
+  display: grid;
+  gap: 1.1rem;
+}
+
+.notes-card {
+  padding: 1.45rem 1.35rem;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 2rem;
+  background: linear-gradient(160deg, #fff3de 0%, #ffe6cf 100%);
+  box-shadow: 0 22px 38px -32px rgba(107, 66, 51, 0.5);
+}
+
+.notes-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.9rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.notes-card__title .icon-svg {
+  width: 1.3rem;
+  height: 1.3rem;
+  color: var(--strawberry-500);
+}
+
+.notes-card__list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.notes-card__list li {
+  position: relative;
+  padding-left: 1.25rem;
+  color: var(--chocolate-500);
+  font-size: 0.93rem;
+  line-height: 1.66;
+}
+
+.notes-card__list li::before {
+  content: '';
+  position: absolute;
+  top: 0.58em;
+  left: 0.15rem;
+  width: 0.48rem;
+  height: 0.48rem;
+  border-radius: 50%;
+  background: var(--strawberry-400);
+  box-shadow: 0 0 0 3px rgba(228, 87, 79, 0.15);
+}
+
+.back-card {
+  display: grid;
+  justify-items: start;
+  gap: 1rem;
+  padding: 1.35rem;
+  border: 1.5px dashed var(--peach-300);
+  border-radius: 2rem;
+  background: rgba(255, 253, 250, 0.82);
+}
+
+.back-card__text {
+  color: var(--color-muted);
+  font-size: 0.93rem;
+  line-height: 1.66;
+}
+
+/* Adaptación a tablet y móvil --------------------------------------------- */
+@media (max-width: 900px) {
+  .recipe__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .recipe__aside {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .recipe-hero {
+    border-radius: 0 0 50% 50% / 0 0 2.25rem 2.25rem;
+  }
+
+  .recipe-hero__img {
+    width: min(88vw, 22rem);
+  }
+
+  .recipe-hero__blob {
+    width: min(76vw, 18rem);
+  }
+
+  .recipe__body {
+    padding-top: 3.25rem;
+  }
+
+  .round-btn {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+
+  .recipe-meta {
+    gap: 0.5rem 1rem;
+    padding: 0.8rem 1.1rem;
+    font-size: 0.84rem;
+  }
+
+  .step {
+    gap: 0.8rem;
+  }
+
+  .step__number {
+    width: 2.4rem;
+    height: 2.4rem;
+    font-size: 1.05rem;
+  }
+
+  .step:not(:last-child)::before {
+    top: 2.6rem;
+    left: 1.2rem;
+  }
+}

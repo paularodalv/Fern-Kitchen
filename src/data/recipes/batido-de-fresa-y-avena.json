@@ -1,0 +1,46 @@
+{
+  "id": "batido-de-fresa-y-avena",
+  "title": "Batido de fresa y avena",
+  "subtitle": "Cremoso, natural y listo en cinco minutos: un desayuno completo en vaso.",
+  "description": "Un batido espeso gracias a la avena y al plátano, con el dulzor justo de la fresa. Es mi desayuno de los días con prisa y también el capricho perfecto para una merienda de domingo.",
+  "category": "bebidas",
+  "tags": ["Rápido", "Sin azúcar añadido"],
+  "image": "images/recipes/batido-fresa.svg",
+  "imageAlt": "Ilustración de un vaso de batido rosa de fresa con fresas y un sorbo de avena",
+  "rating": 4.5,
+  "timeMinutes": 10,
+  "difficulty": "Muy fácil",
+  "servings": 2,
+  "servingsLabel": "vasos",
+  "ingredients": [
+    { "name": "Fresas maduras", "amount": "200 g", "icon": "strawberry" },
+    { "name": "Plátano", "amount": "1 mediano", "icon": "banana" },
+    { "name": "Copos de avena", "amount": "30 g", "icon": "oats" },
+    { "name": "Leche", "amount": "300 ml", "icon": "milk" },
+    { "name": "Yogur natural", "amount": "1 unidad", "icon": "bowl" },
+    { "name": "Miel", "amount": "1 cucharadita", "icon": "honey" }
+  ],
+  "steps": [
+    {
+      "title": "Prepara la fruta",
+      "text": "Lava las fresas, quítales el rabito y trocéalas. Pela el plátano y córtalo en rodajas."
+    },
+    {
+      "title": "Hidrata la avena",
+      "text": "Si quieres un batido más fino, deja los copos de avena en remojo en la leche durante diez minutos antes de batir."
+    },
+    {
+      "title": "Bate todo",
+      "text": "Pon en el vaso de la batidora la fruta, la avena con la leche, el yogur y la miel. Tritura hasta obtener una textura cremosa y sin grumos."
+    },
+    {
+      "title": "Sirve bien frío",
+      "text": "Prueba y ajusta de dulzor. Sirve inmediatamente en dos vasos altos, con unas láminas de fresa por encima."
+    }
+  ],
+  "notes": [
+    "Usa fresas congeladas si no es temporada: el batido quedará más frío y espeso sin necesidad de hielo.",
+    "Para una versión vegana, sustituye la leche por bebida de avena y el yogur por uno de soja."
+  ],
+  "createdAt": "2026-12-16"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "tostada-de-aguacate-y-huevo",
+  "title": "Tostada de aguacate y huevo",
+  "subtitle": "Pan crujiente, aguacate cremoso y un huevo mollet con su yema líquida.",
+  "description": "El desayuno o la cena rápida que nunca falla. Una buena rebanada de pan de hogaza, aguacate machacado con un toque de limón y un huevo poché que corona la tostada. Lista en menos de quince minutos.",
+  "category": "salado",
+  "tags": ["Rápida", "Salado"],
+  "featured": true,
+  "image": "images/recipes/tostada-aguacate.svg",
+  "imageAlt": "Ilustración de una tostada de pan con aguacate, huevo poché y semillas de sésamo",
+  "rating": 4.6,
+  "timeMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 2,
+  "servingsLabel": "tostadas",
+  "ingredients": [
+    { "name": "Pan de hogaza", "amount": "2 rebanadas", "icon": "toast" },
+    { "name": "Aguacate maduro", "amount": "1 unidad", "icon": "bowl" },
+    { "name": "Huevos", "amount": "2 medianos", "icon": "egg" },
+    { "name": "Aceite de oliva", "amount": "1 cucharada", "icon": "honey" },
+    { "name": "Zumo de limón", "amount": "1 chorrito", "icon": "lemon" },
+    { "name": "Semillas de sésamo", "amount": "1 cucharadita", "icon": "oats" },
+    { "name": "Sal y pimienta", "amount": "Al gusto", "icon": "sugar" }
+  ],
+  "steps": [
+    {
+      "title": "Tuesta el pan",
+      "text": "Tuesta las rebanadas hasta que estén doradas y crujientes por fuera pero todavía tiernas por dentro. Reserva en un plato."
+    },
+    {
+      "title": "Prepara el huevo poché",
+      "text": "Lleva agua a un hervor suave con un chorrito de vinagre. Remueve para formar un remolino, casca el huevo en el centro y cuécelo tres minutos. Saca con una espumadera sobre papel de cocina."
+    },
+    {
+      "title": "Machaca el aguacate",
+      "text": "Pela el aguacate, retira el hueso y machácalo con un tenedor junto al zumo de limón, una pizca de sal y pimienta. Deja algunos trocitos para notar la textura."
+    },
+    {
+      "title": "Monta la tostada",
+      "text": "Unta el aguacate sobre el pan, coloca el huevo encima, añade un hilo de aceite de oliva y termina con las semillas de sésamo y un poco de pimienta recién molida."
+    }
+  ],
+  "notes": [
+    "Si el aguacate está muy duro, déjalo un día a temperatura ambiente junto a una manzana para que madure.",
+    "Puedes sustituir el huevo poché por uno a la plancha si prefieres algo más sencillo."
+  ],
+  "createdAt": "2026-12-16"
+}

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="tostadaTitle tostadaDesc">
+  <title id="tostadaTitle">Tostada de aguacate y huevo</title>
+  <desc id="tostadaDesc">Ilustración de dos tostadas de pan con aguacate, huevo poché, sésamo y tomates cherry sobre un plato.</desc>
+  <defs>
+    <linearGradient id="crustG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E7B271"/>
+      <stop offset="1" stop-color="#C48544"/>
+    </linearGradient>
+    <linearGradient id="crumbG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE3B8"/>
+      <stop offset="1" stop-color="#F3CE93"/>
+    </linearGradient>
+    <linearGradient id="avoG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B8D18C"/>
+      <stop offset="1" stop-color="#7E9C60"/>
+    </linearGradient>
+    <radialGradient id="yolkG" cx=".4" cy=".35" r=".75">
+      <stop offset="0" stop-color="#FBD76F"/>
+      <stop offset="1" stop-color="#EBA83C"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="300" cy="414" rx="230" ry="30" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="398" rx="244" ry="40" fill="#EBCDBB" opacity=".6"/>
+  <ellipse cx="300" cy="390" rx="244" ry="40" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="387" rx="190" ry="28" fill="#FFF1E4"/>
+
+  <!-- Tostada izquierda -->
+  <g transform="translate(228 268) rotate(-8)">
+    <path d="M-104-58c0-24 18-38 44-38h120c26 0 44 14 44 38v96c0 24-18 40-44 40h-120c-26 0-44-16-44-40v-96Z" fill="url(#crustG)" stroke="#A9683A" stroke-width="4"/>
+    <path d="M-88-50c0-16 12-26 30-26h116c18 0 30 10 30 26v82c0 16-12 26-30 26h-116c-18 0-30-10-30-26v-82Z" fill="url(#crumbG)"/>
+    <!-- Aguacate en abanico -->
+    <g fill="url(#avoG)" stroke="#6E8E4E" stroke-width="2.4">
+      <path d="M-72-8c16-26 58-34 86-16-4 22-32 38-70 34-8-1-14-8-16-18Z"/>
+      <path d="M-64 10c16-26 58-34 86-16-4 22-32 38-70 34-8-1-14-8-16-18Z"/>
+      <path d="M-56 28c16-26 58-34 86-16-4 22-32 38-70 34-8-1-14-8-16-18Z"/>
+    </g>
+    <g fill="#DCE8B8" opacity=".7">
+      <ellipse cx="-18" cy="-8" rx="12" ry="4" transform="rotate(-20 -18 -8)"/>
+      <ellipse cx="-10" cy="10" rx="12" ry="4" transform="rotate(-20 -10 10)"/>
+      <ellipse cx="-2" cy="28" rx="12" ry="4" transform="rotate(-20 -2 28)"/>
+    </g>
+    <!-- Huevo poché -->
+    <g transform="translate(34 -6)">
+      <path d="M-44 4c-8-24 14-46 44-44 28-2 50 20 38 42-10 20-74 24-82 2Z" fill="#FFFDF8" stroke="#E8D6C2" stroke-width="3"/>
+      <circle cx="4" cy="-8" r="21" fill="url(#yolkG)" stroke="#E3A13A" stroke-width="2.5"/>
+      <ellipse cx="-4" cy="-16" rx="6" ry="3" fill="#FFF3C8" transform="rotate(-20 -4 -16)"/>
+    </g>
+    <!-- Semillas y copos -->
+    <g fill="#FFF8E6">
+      <ellipse cx="-56" cy="-34" rx="4" ry="2" transform="rotate(20 -56 -34)"/>
+      <ellipse cx="-36" cy="-42" rx="4" ry="2" transform="rotate(-15 -36 -42)"/>
+      <ellipse cx="-16" cy="-36" rx="4" ry="2" transform="rotate(30 -16 -36)"/>
+    </g>
+    <g fill="#E4574F">
+      <circle cx="58" cy="-34" r="3"/><circle cx="76" cy="-22" r="2.4"/><circle cx="50" cy="-50" r="2.4"/>
+    </g>
+  </g>
+
+  <!-- Tostada derecha -->
+  <g transform="translate(382 296) rotate(7)">
+    <path d="M-104-58c0-24 18-38 44-38h120c26 0 44 14 44 38v96c0 24-18 40-44 40h-120c-26 0-44-16-44-40v-96Z" fill="url(#crustG)" stroke="#A9683A" stroke-width="4"/>
+    <path d="M-88-50c0-16 12-26 30-26h116c18 0 30 10 30 26v82c0 16-12 26-30 26h-116c-18 0-30-10-30-26v-82Z" fill="url(#crumbG)"/>
+    <!-- Aguacate machacado -->
+    <path d="M-78-20c14-20 48-28 76-18 20 8 22 28 8 38-12 12-40 18-64 10-16-6-26-18-20-30Z" fill="url(#avoG)" stroke="#6E8E4E" stroke-width="2.4"/>
+    <path d="M-58-14c10-8 26-12 40-8M-62 6c12-6 26-8 38-4" fill="none" stroke="#DCE8B8" stroke-width="2.6" stroke-linecap="round" opacity=".7"/>
+    <!-- Huevo -->
+    <g transform="translate(36 -8)">
+      <path d="M-46 4c-8-24 14-48 44-46 28-2 52 22 40 44-10 20-76 24-84 2Z" fill="#FFFDF8" stroke="#E8D6C2" stroke-width="3"/>
+      <circle cx="4" cy="-10" r="22" fill="url(#yolkG)" stroke="#E3A13A" stroke-width="2.5"/>
+      <ellipse cx="-4" cy="-18" rx="6" ry="3" fill="#FFF3C8" transform="rotate(-20 -4 -18)"/>
+    </g>
+    <g fill="#FFF8E6">
+      <ellipse cx="-48" cy="34" rx="4" ry="2" transform="rotate(20 -48 34)"/>
+      <ellipse cx="-26" cy="40" rx="4" ry="2" transform="rotate(-15 -26 40)"/>
+      <ellipse cx="-6" cy="34" rx="4" ry="2" transform="rotate(30 -6 34)"/>
+    </g>
+    <g fill="#6B4233" opacity=".6">
+      <circle cx="-40" cy="-34" r="2"/><circle cx="-20" cy="-42" r="1.6"/><circle cx="0" cy="-32" r="1.8"/>
+    </g>
+  </g>
+
+  <!-- Tomates cherry y albahaca -->
+  <g>
+    <circle cx="126" cy="356" r="22" fill="#E4574F" stroke="#C7443E" stroke-width="3"/>
+    <circle cx="134" cy="368" r="22" fill="#EE6E66" stroke="#C7443E" stroke-width="3"/>
+    <path d="M128 350c2-6 8-8 14-8-3 6-7 9-14 8ZM128 350c-4-4-10-4-15-2 4 5 9 6 15 2Z" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2"/>
+    <circle cx="134" cy="368" r="6" fill="#FF9A90" opacity=".55"/>
+    <path d="M478 338c16-18 38-20 54-10-8 18-30 26-54 10Z" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M482 340c16-6 32-10 46-12" fill="none" stroke="#6E8E4E" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M92 140c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M520 128c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="150" cy="106" r="5" fill="#F9C7C3"/>
+    <circle cx="494" cy="232" r="4" fill="#F7CB72"/>
+    <circle cx="104" cy="252" r="3.5" fill="#8FAE6B" opacity=".7"/>
+  </g>
+</svg>

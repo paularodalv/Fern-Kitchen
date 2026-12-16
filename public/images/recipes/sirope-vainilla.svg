@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="siropeTitle siropeDesc">
+  <title id="siropeTitle">Sirope de vainilla casero</title>
+  <desc id="siropeDesc">Ilustración de una botella de cristal con sirope de vainilla dorado, vainas de vainilla y flores blancas.</desc>
+  <defs>
+    <linearGradient id="syrupG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FBE08C"/>
+      <stop offset=".55" stop-color="#F2BD55"/>
+      <stop offset="1" stop-color="#D99432"/>
+    </linearGradient>
+    <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFF9EC"/>
+      <stop offset=".5" stop-color="#FBE9C8"/>
+      <stop offset="1" stop-color="#EFD3A6"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="300" cy="428" rx="206" ry="26" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="416" rx="228" ry="34" fill="#FBE3D6"/>
+  <ellipse cx="300" cy="412" rx="176" ry="24" fill="#FFF3E8"/>
+
+  <!-- Vainas de vainilla -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M134 372c18-92 44-166 86-232" stroke="#6B4233" stroke-width="8"/>
+    <path d="M134 372c18-92 44-166 86-232" stroke="#8B5843" stroke-width="3"/>
+    <path d="M476 378c-12-96-36-174-76-244" stroke="#6B4233" stroke-width="8"/>
+    <path d="M476 378c-12-96-36-174-76-244" stroke="#8B5843" stroke-width="3"/>
+  </g>
+
+  <!-- Botella -->
+  <path d="M276 76h48v58c0 14 6 24 16 34 24 22 38 50 38 88v128c0 22-16 38-38 38h-80c-22 0-38-16-38-38V256c0-38 14-66 38-88 10-10 16-20 16-34V76Z" fill="url(#glassG)" stroke="#6B4233" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M248 196c-20 20-30 44-30 74v112c0 16 10 28 26 28h112c16 0 26-12 26-28V270c0-30-10-54-30-74-12-12-20-26-20-44V86h-64v66c0 18-8 32-20 44Z" fill="url(#syrupG)" opacity=".9"/>
+  <ellipse cx="300" cy="192" rx="58" ry="16" fill="#FCE9A6" opacity=".75"/>
+  <!-- Cuello y corcho -->
+  <rect x="274" y="52" width="52" height="34" rx="8" fill="#D9A45F" stroke="#6B4233" stroke-width="4"/>
+  <path d="M278 58h44M278 74h44" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+  <rect x="270" y="80" width="60" height="12" rx="5" fill="#FFF3E2" stroke="#6B4233" stroke-width="3.4"/>
+
+  <!-- Brillo del cristal -->
+  <path d="M224 256c0-28 10-52 30-72" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+  <path d="M220 292v72" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <path d="M378 300v58" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+
+  <!-- Etiqueta -->
+  <rect x="244" y="270" width="112" height="96" rx="18" fill="#FFF8EC" stroke="#6B4233" stroke-width="3.4"/>
+  <g transform="translate(300 306)">
+    <path d="M-16 14c-2-18 6-34 16-42 10 8 18 24 16 42-10 5-22 5-32 0Z" fill="#F7CB72" stroke="#6B4233" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M0-26v56M-10-14c4 0 7 2 10 6M10-14c-4 0-7 2-10 6" fill="none" stroke="#D99432" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M-18 20c6-8 30-8 36 0" fill="none" stroke="#6E8E4E" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M268 348h64" stroke="#E7C6A0" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+
+  <!-- Flores de vainilla -->
+  <g transform="translate(446 328)">
+    <g fill="#FFFDF8" stroke="#E7C6A0" stroke-width="2.4">
+      <ellipse cx="0" cy="-20" rx="12" ry="19"/>
+      <ellipse cx="18" cy="4" rx="19" ry="12" transform="rotate(30 18 4)"/>
+      <ellipse cx="-18" cy="4" rx="19" ry="12" transform="rotate(-30 -18 4)"/>
+      <ellipse cx="11" cy="20" rx="10" ry="16" transform="rotate(-35 11 20)"/>
+      <ellipse cx="-11" cy="20" rx="10" ry="16" transform="rotate(35 -11 20)"/>
+    </g>
+    <circle cy="2" r="7" fill="#F7CB72" stroke="#D2A23A" stroke-width="2"/>
+  </g>
+  <g transform="translate(160 262) scale(.8)">
+    <g fill="#FFFDF8" stroke="#E7C6A0" stroke-width="2.4">
+      <ellipse cx="0" cy="-20" rx="12" ry="19"/>
+      <ellipse cx="18" cy="4" rx="19" ry="12" transform="rotate(30 18 4)"/>
+      <ellipse cx="-18" cy="4" rx="19" ry="12" transform="rotate(-30 -18 4)"/>
+      <ellipse cx="11" cy="20" rx="10" ry="16" transform="rotate(-35 11 20)"/>
+      <ellipse cx="-11" cy="20" rx="10" ry="16" transform="rotate(35 -11 20)"/>
+    </g>
+    <circle cy="2" r="7" fill="#F7CB72" stroke="#D2A23A" stroke-width="2"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M112 128c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M504 124c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="150" cy="96" r="5" fill="#F9C7C3"/>
+    <circle cx="492" cy="232" r="4" fill="#F7CB72"/>
+    <circle cx="96" cy="260" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="508" cy="386" r="4" fill="#F9C7C3"/>
+  </g>
+</svg>

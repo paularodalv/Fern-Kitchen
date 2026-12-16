@@ -1,0 +1,52 @@
+{
+  "id": "tarta-de-fresas-y-chocolate",
+  "title": "Tarta de fresas y chocolate",
+  "subtitle": "Una tarta cremosa de chocolate con fresas frescas y un baño de nata sedosa.",
+  "description": "Esta tarta reúne lo mejor de un postre de domingo: una base de galleta con chocolate, una crema suave y fresas brillantes por encima. Se prepara con calma y sin horno, y mejora si reposa unas horas en la nevera.",
+  "category": "dulce",
+  "tags": ["Sin horno", "Para compartir"],
+  "featured": true,
+  "image": "images/recipes/tarta-fresas-chocolate.svg",
+  "imageAlt": "Ilustración de una tarta de chocolate cubierta de nata y fresas",
+  "rating": 4.8,
+  "timeMinutes": 45,
+  "difficulty": "Media",
+  "servings": 8,
+  "servingsLabel": "porciones",
+  "ingredients": [
+    { "name": "Fresas", "amount": "300 g", "icon": "strawberry" },
+    { "name": "Chocolate negro", "amount": "200 g", "icon": "chocolate" },
+    { "name": "Nata para montar", "amount": "400 ml", "icon": "cream" },
+    { "name": "Galletas tipo María", "amount": "180 g", "icon": "biscuit" },
+    { "name": "Mantequilla", "amount": "70 g", "icon": "butter" },
+    { "name": "Azúcar glas", "amount": "60 g", "icon": "sugar" },
+    { "name": "Queso crema", "amount": "150 g", "icon": "bowl" }
+  ],
+  "steps": [
+    {
+      "title": "Tritura las galletas",
+      "text": "Tritura las galletas hasta obtener un polvo fino. Mézclalas con la mantequilla derretida hasta que la textura recuerde a arena húmeda."
+    },
+    {
+      "title": "Forma la base",
+      "text": "Forra el fondo de un molde desmontable de 20 cm y presiona con el dorso de una cuchara. Reserva en la nevera mientras preparas el relleno."
+    },
+    {
+      "title": "Derrite el chocolate",
+      "text": "Funde el chocolate al baño maría o en golpes cortos de microondas. Deja que se enfríe un poco antes de incorporarlo."
+    },
+    {
+      "title": "Monta la crema de chocolate",
+      "text": "Semimonta la nata con el azúcar glas. Añade el queso crema y el chocolate fundido con movimientos suaves y envolventes."
+    },
+    {
+      "title": "Monta y decora",
+      "text": "Vierte la crema sobre la base y alisa la superficie. Refrigera al menos 4 horas y decora con las fresas laminadas justo antes de servir."
+    }
+  ],
+  "notes": [
+    "Si el chocolate está muy caliente, la nata puede cortarse: espera a que baje a temperatura ambiente.",
+    "Las fresas quedan más brillantes si las pincelas con un poco de mermelada de fresa diluida en agua."
+  ],
+  "createdAt": "2026-12-16"
+}

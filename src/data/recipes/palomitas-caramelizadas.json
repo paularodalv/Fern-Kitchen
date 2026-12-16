@@ -1,0 +1,45 @@
+{
+  "id": "palomitas-caramelizadas",
+  "title": "Palomitas caramelizadas",
+  "subtitle": "Crujientes, dulces y con ese punto de caramelo que huele a cine en casa.",
+  "description": "Una tarde de película pide palomitas caseras. Aquí se hacen en sartén con azúcar moreno y mantequilla, sin necesidad de horno ni de máquinas especiales. El truco es no remover mientras sube el caramelo.",
+  "category": "otros",
+  "tags": ["Sin horno", "Para picar"],
+  "image": "images/recipes/palomitas-caramelo.svg",
+  "imageAlt": "Ilustración de un cubo de palomitas caramelizadas con granos de maíz alrededor",
+  "rating": 4.4,
+  "timeMinutes": 15,
+  "difficulty": "Fácil",
+  "servings": 4,
+  "servingsLabel": "porciones",
+  "ingredients": [
+    { "name": "Maíz para palomitas", "amount": "80 g", "icon": "oats" },
+    { "name": "Azúcar moreno", "amount": "60 g", "icon": "sugar" },
+    { "name": "Mantequilla", "amount": "30 g", "icon": "butter" },
+    { "name": "Agua", "amount": "1 cucharada", "icon": "milk" },
+    { "name": "Sal", "amount": "1 pizca", "icon": "sugar" }
+  ],
+  "steps": [
+    {
+      "title": "Prepara la sartén",
+      "text": "Usa una sartén grande con tapa. Derrite la mantequilla a fuego medio y añade el azúcar moreno y el agua. Remueve hasta formar un caramelo ligero."
+    },
+    {
+      "title": "Añade el maíz",
+      "text": "Incorpora el maíz y la pizca de sal y remueve para cubrir todos los granos con el caramelo. Tapa la sartén."
+    },
+    {
+      "title": "Deja que estallen",
+      "text": "Baja el fuego y espera a que empiecen a estallar. Agita la sartén de vez en cuando con la tapa puesta, sin destaparla hasta que dejen de oírse los estallidos."
+    },
+    {
+      "title": "Enfría y separa",
+      "text": "Vuelca las palomitas sobre papel de hornear y extiéndelas con una espátula para que no se peguen. Deja enfriar unos minutos y separa los racimos con las manos."
+    }
+  ],
+  "notes": [
+    "No remuevas las palomitas mientras estén tapadas: el caramelo necesita quedarse quieto para no cristalizar.",
+    "Guárdalas en un tarro hermético y se mantienen crujientes hasta tres días."
+  ],
+  "createdAt": "2026-12-16"
+}

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="masaTitle masaDesc">
+  <title id="masaTitle">Masa de pizza casera</title>
+  <desc id="masaDesc">Ilustración de una pizza casera sobre tabla de madera con tomate, mozzarella y albahaca.</desc>
+  <defs>
+    <linearGradient id="boardG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EBC08A"/>
+      <stop offset="1" stop-color="#CF9A60"/>
+    </linearGradient>
+    <radialGradient id="crustG" cx=".45" cy=".4" r=".7">
+      <stop offset=".72" stop-color="#F6D49C"/>
+      <stop offset="1" stop-color="#DFA257"/>
+    </radialGradient>
+    <radialGradient id="sauceG" cx=".45" cy=".4" r=".7">
+      <stop offset="0" stop-color="#F07066"/>
+      <stop offset="1" stop-color="#D8453F"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="300" cy="426" rx="230" ry="28" fill="#D9A98F" opacity=".32"/>
+
+  <!-- Tabla de madera -->
+  <g transform="rotate(-4 300 266)">
+    <rect x="78" y="170" width="444" height="196" rx="46" fill="url(#boardG)" stroke="#A9683A" stroke-width="4"/>
+    <rect x="96" y="188" width="408" height="160" rx="34" fill="none" stroke="#F2CE9B" stroke-width="3" opacity=".55"/>
+    <path d="M118 224c60-8 120-8 180 0M320 330c50-6 100-6 150 0" fill="none" stroke="#B77A3E" stroke-width="2.6" stroke-linecap="round" opacity=".45"/>
+    <circle cx="480" cy="228" r="15" fill="#B77A3E" stroke="#8B5A34" stroke-width="3"/>
+    <path d="M480 215v26M467 228h26" stroke="#EBC08A" stroke-width="2.4"/>
+  </g>
+
+  <!-- Pizza -->
+  <circle cx="300" cy="256" r="150" fill="url(#crustG)" stroke="#A9683A" stroke-width="4"/>
+  <path d="M173 190c18-30 48-52 82-63M432 300c-8 34-30 64-60 82" fill="none" stroke="#FBE3B8" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <circle cx="300" cy="256" r="124" fill="url(#sauceG)"/>
+  <path d="M198 242c22-46 70-78 122-78" fill="none" stroke="#F58C84" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+
+  <!-- Mozzarella -->
+  <g fill="#FFF8E8" stroke="#E7C6A0" stroke-width="3">
+    <ellipse cx="244" cy="196" rx="30" ry="23" transform="rotate(-18 244 196)"/>
+    <ellipse cx="340" cy="188" rx="27" ry="21" transform="rotate(14 340 188)"/>
+    <ellipse cx="392" cy="252" rx="30" ry="24" transform="rotate(-8 392 252)"/>
+    <ellipse cx="312" cy="268" rx="32" ry="25" transform="rotate(10 312 268)"/>
+    <ellipse cx="232" cy="292" rx="28" ry="22" transform="rotate(20 232 292)"/>
+    <ellipse cx="304" cy="342" rx="26" ry="20" transform="rotate(-14 304 342)"/>
+  </g>
+  <g fill="#FFFFFF" opacity=".65">
+    <ellipse cx="238" cy="188" rx="10" ry="5" transform="rotate(-18 238 188)"/>
+    <ellipse cx="336" cy="180" rx="9" ry="4.5" transform="rotate(14 336 180)"/>
+    <ellipse cx="306" cy="260" rx="11" ry="5" transform="rotate(10 306 260)"/>
+    <ellipse cx="386" cy="244" rx="10" ry="5" transform="rotate(-8 386 244)"/>
+  </g>
+
+  <!-- Albahaca -->
+  <g fill="#8FAE6B" stroke="#6E8E4E" stroke-width="3" stroke-linejoin="round">
+    <path d="M272 228c10-24 34-36 58-32-6 22-26 36-52 36 10 12 16 24 18 36-16-8-26-22-24-40Z"/>
+    <path d="M352 286c-2-20 12-38 34-42 4 20-8 38-30 46 12 6 22 14 28 24-16 0-30-10-32-28Z"/>
+    <path d="M212 258c-14-8-22-24-18-42 18 6 28 22 26 42 12-4 24-4 34 0-10 12-26 16-42 0Z"/>
+  </g>
+  <g fill="none" stroke="#6E8E4E" stroke-width="2.2" stroke-linecap="round">
+    <path d="M324 208c-18 0-38 8-52 20"/>
+    <path d="M382 254c-8 14-24 26-42 32"/>
+    <path d="M200 232c8-12 20-22 34-26"/>
+  </g>
+
+  <!-- Toques de orégano y harina -->
+  <g fill="#6E8E4E">
+    <circle cx="270" cy="252" r="3"/><circle cx="348" cy="226" r="2.6"/><circle cx="270" cy="314" r="2.8"/>
+    <circle cx="352" cy="330" r="2.4"/><circle cx="194" cy="276" r="2.4"/><circle cx="406" cy="292" r="2.6"/>
+  </g>
+  <g fill="#FFF8EC" opacity=".75">
+    <circle cx="132" cy="336" r="4"/><circle cx="150" cy="350" r="2.6"/><circle cx="462" cy="342" r="3.4"/><circle cx="478" cy="330" r="2.2"/>
+  </g>
+
+  <!-- Brillos -->
+  <g>
+    <path d="M96 118c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M516 112c2 11 7 16 18 18-11 2-16 7-18 18-2-11-7-16-18-18 11-2 16-7 18-18Z" fill="#F29C96"/>
+    <circle cx="160" cy="92" r="5" fill="#F9C7C3"/>
+    <circle cx="498" cy="196" r="4" fill="#F7CB72"/>
+    <circle cx="92" cy="242" r="3.5" fill="#8FAE6B" opacity=".7"/>
+    <circle cx="520" cy="388" r="4" fill="#F9C7C3"/>
+  </g>
+</svg>
