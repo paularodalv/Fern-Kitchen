@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="tartaPorcionTitle tartaPorcionDesc">
+  <title id="tartaPorcionTitle">Porción de tarta de fresas y chocolate</title>
+  <desc id="tartaPorcionDesc">Ilustración de una porción de tarta de chocolate con nata y una fresa sobre un plato pequeño.</desc>
+  <defs>
+    <linearGradient id="sliceChoco" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5843"/>
+      <stop offset=".55" stop-color="#6B4233"/>
+      <stop offset="1" stop-color="#573326"/>
+    </linearGradient>
+    <linearGradient id="sliceCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFBF3"/>
+      <stop offset="1" stop-color="#F8E2C6"/>
+    </linearGradient>
+    <linearGradient id="sliceBerry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F26B62"/>
+      <stop offset="1" stop-color="#D8453F"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sombra y plato -->
+  <ellipse cx="300" cy="392" rx="206" ry="28" fill="#D9A98F" opacity=".32"/>
+  <ellipse cx="300" cy="376" rx="216" ry="34" fill="#EBCDBB" opacity=".6"/>
+  <ellipse cx="300" cy="368" rx="216" ry="34" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="366" rx="168" ry="22" fill="#FFF1E4"/>
+
+  <!-- Porción triangular -->
+  <path d="M188 208 L388 188 L370 360 A144 32 0 0 1 150 330 Z" fill="url(#sliceChoco)"/>
+  <path d="M188 208 L388 188 L384 224 L174 250 Z" fill="url(#sliceCream)" stroke="#EBCFB0" stroke-width="2"/>
+  <path d="M174 250 L384 224 L379 268 L166 292 Z" fill="#7A4C3A"/>
+  <path d="M166 292 L379 268 L373 316 L160 328 Z" fill="url(#sliceChoco)"/>
+  <path d="M160 328 L373 316 L370 360 A144 32 0 0 1 150 330 Z" fill="#5C382B"/>
+  <g fill="#4E2E23" opacity=".35">
+    <circle cx="206" cy="284" r="2"/><circle cx="248" cy="270" r="1.6"/><circle cx="292" cy="262" r="2.2"/>
+    <circle cx="336" cy="254" r="1.6"/><circle cx="224" cy="312" r="1.8"/><circle cx="282" cy="304" r="2"/>
+    <circle cx="334" cy="320" r="1.6"/><circle cx="204" cy="342" r="1.8"/>
+  </g>
+  <g fill="url(#sliceCream)">
+    <path d="M206 230h16v44a8 8 0 0 1-16 0Z"/>
+    <path d="M258 222h18v52a9 9 0 0 1-18 0Z"/>
+    <path d="M316 216h16v40a8 8 0 0 1-16 0Z"/>
+    <path d="M352 212h14v34a7 7 0 0 1-14 0Z"/>
+  </g>
+
+  <!-- Fresa sobre la porción -->
+  <path d="M264 152c-18 4-30 17-31 34 17 2 33-4 43-17 10 13 26 19 43 17-1-17-13-30-31-34Z" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M276 146c2 16 2 44-7 66 13 8 30 8 43 0-9-22-9-50-7-66-10-5-19-5-29 0Z" fill="url(#sliceBerry)" stroke="#C7443E" stroke-width="2.4" stroke-linejoin="round"/>
+  <g fill="#FFE7C4">
+    <ellipse cx="274" cy="172" rx="1.5" ry="2.2"/><ellipse cx="290" cy="168" rx="1.5" ry="2.2"/>
+    <ellipse cx="303" cy="180" rx="1.5" ry="2.2"/><ellipse cx="282" cy="190" rx="1.5" ry="2.2"/>
+    <ellipse cx="296" cy="202" rx="1.5" ry="2.2"/>
+  </g>
+  <path d="M292 137c4-10 12-15 24-15-2 10-9 17-20 19" fill="#8FAE6B" stroke="#6E8E4E" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- Tenedor -->
+  <g fill="none" stroke="#D9A98F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M438 210v150"/>
+    <path d="M424 210v36a14 14 0 0 0 14 14M452 210v36a14 14 0 0 1-14 14"/>
+  </g>
+
+  <!-- Confeti -->
+  <g>
+    <path d="M92 128c2.5 15 9.5 22 24.5 24.5-15 2.5-22 9.5-24.5 24.5-2.5-15-9.5-22-24.5-24.5 15-2.5 22-9.5 24.5-24.5Z" fill="#F7CB72"/>
+    <path d="M506 104c2 12 7.5 17.5 19.5 19.5-12 2-17.5 7.5-19.5 19.5-2-12-7.5-17.5-19.5-19.5 12-2 17.5-7.5 19.5-19.5Z" fill="#F29C96"/>
+    <circle cx="118" cy="300" r="5" fill="#F9C7C3"/>
+    <circle cx="500" cy="306" r="4" fill="#F7CB72"/>
+    <circle cx="440" cy="86" r="3.5" fill="#8FAE6B" opacity=".7"/>
+  </g>
+</svg>

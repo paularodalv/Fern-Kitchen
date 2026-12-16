@@ -1,6 +1,6 @@
 import { icon } from '../js/icons.js';
 import { escapeHtml, formatRating, formatTime } from '../js/format.js';
-import { asset, buildSearchText } from '../js/data.js';
+import { asset, buildSearchText, DEFAULT_RECIPE_IMAGE } from '../js/data.js';
 import { isFavorite } from '../js/favorites.js';
 
 export function RecipeCard({ recipe, category }) {
@@ -21,6 +21,7 @@ export function RecipeCard({ recipe, category }) {
         <img
           class="recipe-card__img"
           src="${escapeHtml(asset(recipe.image))}"
+          data-fallback-image="${escapeHtml(asset(DEFAULT_RECIPE_IMAGE))}"
           alt="${escapeHtml(recipe.imageAlt ?? recipe.title)}"
           width="600"
           height="480"
@@ -50,7 +51,7 @@ export function RecipeCard({ recipe, category }) {
 
       <div class="recipe-card__body">
         <h3 class="recipe-card__title">
-          <a class="recipe-card__title-link" href="#/receta/${encodeURIComponent(recipe.id)}">
+          <a class="recipe-card__title-link" href="#/receta/${encodeURIComponent(recipe.slug)}">
             ${escapeHtml(recipe.title)}
           </a>
         </h3>

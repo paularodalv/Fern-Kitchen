@@ -1,12 +1,18 @@
 {
   "id": "salsa-de-chocolate-caliente",
+  "slug": "salsa-de-chocolate-caliente",
   "title": "Salsa de chocolate caliente",
   "subtitle": "Una salsa brillante y sedosa para bañar frutas, tartas, helados o tortitas.",
   "description": "Con tres ingredientes y diez minutos tienes una salsa de chocolate intensa que se vierte en hilo. La pequeña pizca de sal realza el cacao y la mantequilla le da ese brillo de pastelería.",
   "category": "salsas",
-  "tags": ["Sin horno", "Para postres"],
+  "subcategory": "Salsas de chocolate",
+  "tags": [
+    "Sin horno",
+    "Para postres"
+  ],
   "image": "images/recipes/salsa-chocolate.svg",
   "imageAlt": "Ilustración de un bol de salsa de chocolate brillante con una cuchara y trozos de chocolate",
+  "gallery": [],
   "rating": 4.7,
   "prepMinutes": 3,
   "cookMinutes": 7,
@@ -17,10 +23,34 @@
   "servingsOne": "ración",
   "servingsLabel": "raciones",
   "ingredients": [
-    { "name": "Chocolate negro 70 %", "quantity": 150, "unit": "g", "icon": "chocolate", "image": "images/ingredients/chocolate.svg" },
-    { "name": "Nata líquida", "quantity": 150, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
-    { "name": "Mantequilla", "quantity": 20, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
-    { "name": "Sal", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/sal.svg" }
+    {
+      "name": "Chocolate negro 70 %",
+      "quantity": 150,
+      "unit": "g",
+      "icon": "chocolate",
+      "image": "images/ingredients/chocolate.svg"
+    },
+    {
+      "name": "Nata líquida",
+      "quantity": 150,
+      "unit": "ml",
+      "icon": "cream",
+      "image": "images/ingredients/nata.svg"
+    },
+    {
+      "name": "Mantequilla",
+      "quantity": 20,
+      "unit": "g",
+      "icon": "butter",
+      "image": "images/ingredients/mantequilla.svg"
+    },
+    {
+      "name": "Sal",
+      "quantity": 1,
+      "unit": "pizca",
+      "icon": "sugar",
+      "image": "images/ingredients/sal.svg"
+    }
   ],
   "steps": [
     {
@@ -45,7 +75,16 @@
     "Remover desde el centro con movimientos circulares evita que se formen grumos."
   ],
   "conservation": "En la nevera, en un tarro hermético, se conserva hasta una semana. Para recuperarla, caliéntala al baño maría o en golpes de microondas muy cortos removiendo entre cada uno.",
-  "allergens": ["Lácteos"],
-  "utensils": ["Cazo pequeño", "Espátula", "Cuchillo", "Tabla", "Tarro hermético"],
-  "personalNotes": "Unas gotas de extracto de vainilla o una pizca de guindilla en polvo cambian por completo su carácter."
+  "allergens": [
+    "Lácteos"
+  ],
+  "utensils": [
+    "Cazo pequeño",
+    "Espátula",
+    "Cuchillo",
+    "Tabla",
+    "Tarro hermético"
+  ],
+  "personalNotes": "Unas gotas de extracto de vainilla o una pizca de guindilla en polvo cambian por completo su carácter.",
+  "createdAt": "2026-12-16"
 }

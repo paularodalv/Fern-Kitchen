@@ -1,12 +1,18 @@
 {
   "id": "sirope-de-vainilla-casero",
+  "slug": "sirope-de-vainilla-casero",
   "title": "Sirope de vainilla casero",
   "subtitle": "Un sirope dorado y aromático para tortitas, cafés, batidos y postres.",
   "description": "Se prepara con tres ingredientes y dura semanas en la nevera. Las vainas de vainilla infusionan el almíbar mientras se cocina, así que la cocina entera huele a repostería. Ideal para bañar tortitas o endulzar un café.",
   "category": "siropes",
-  "tags": ["Sin horno", "Básico"],
+  "subcategory": "Siropes de vainilla",
+  "tags": [
+    "Sin horno",
+    "Básico"
+  ],
   "image": "images/recipes/sirope-vainilla.svg",
   "imageAlt": "Ilustración de una botella de sirope de vainilla dorado con vainas y flores de vainilla",
+  "gallery": [],
   "rating": 4.5,
   "prepMinutes": 5,
   "cookMinutes": 15,
@@ -17,10 +23,34 @@
   "servingsOne": "tarro",
   "servingsLabel": "tarros",
   "ingredients": [
-    { "name": "Azúcar blanco", "quantity": 200, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Agua", "quantity": 150, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Vainas de vainilla", "quantity": 2, "unit": "unidad", "icon": "honey", "image": "images/ingredients/canela.svg" },
-    { "name": "Miel", "quantity": 1, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/miel.svg" }
+    {
+      "name": "Azúcar blanco",
+      "quantity": 200,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Agua",
+      "quantity": 150,
+      "unit": "ml",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Vainas de vainilla",
+      "quantity": 2,
+      "unit": "unidad",
+      "icon": "honey",
+      "image": "images/ingredients/canela.svg"
+    },
+    {
+      "name": "Miel",
+      "quantity": 1,
+      "unit": "cucharada",
+      "icon": "honey",
+      "image": "images/ingredients/miel.svg"
+    }
   ],
   "steps": [
     {
@@ -50,6 +80,13 @@
   ],
   "conservation": "Hasta un mes en la nevera en un tarro hermético. Si aparece algún cristal de azúcar, caliéntalo suavemente con unas gotas de agua y vuelve a envasar.",
   "allergens": [],
-  "utensils": ["Cazo", "Cuchillo pequeño", "Colador fino", "Tarro de cristal limpio", "Cazo para envasar"],
-  "personalNotes": "Sustituye parte del azúcar blanco por azúcar moreno para conseguir un sirope con notas más tostadas."
+  "utensils": [
+    "Cazo",
+    "Cuchillo pequeño",
+    "Colador fino",
+    "Tarro de cristal limpio",
+    "Cazo para envasar"
+  ],
+  "personalNotes": "Sustituye parte del azúcar blanco por azúcar moreno para conseguir un sirope con notas más tostadas.",
+  "createdAt": "2026-12-16"
 }

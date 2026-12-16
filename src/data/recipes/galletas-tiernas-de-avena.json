@@ -1,13 +1,19 @@
 {
   "id": "galletas-tiernas-de-avena",
+  "slug": "galletas-tiernas-de-avena",
   "title": "Galletas tiernas de avena",
   "subtitle": "Crujientes por fuera, jugosas por dentro y con un aroma suave a miel y canela.",
   "description": "Son las galletas de toda la vida, con copos de avena que les dan un centro tierno y mucho carácter. Se preparan en un bol y en menos de media hora tienes la cocina oliendo a desayuno de fin de semana.",
   "category": "desayunos",
-  "tags": ["Fáciles", "Con avena"],
+  "subcategory": "Galletas",
+  "tags": [
+    "Fáciles",
+    "Con avena"
+  ],
   "featured": true,
   "image": "images/recipes/galletas-avena.svg",
   "imageAlt": "Ilustración de varias galletas de avena doradas con chips de chocolate",
+  "gallery": [],
   "rating": 4.6,
   "prepMinutes": 15,
   "cookMinutes": 10,
@@ -18,13 +24,57 @@
   "servingsOne": "galleta",
   "servingsLabel": "galletas",
   "ingredients": [
-    { "name": "Copos de avena", "quantity": 150, "unit": "g", "icon": "oats", "image": "images/ingredients/avena.svg" },
-    { "name": "Harina integral", "quantity": 120, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
-    { "name": "Mantequilla", "quantity": 100, "unit": "g", "note": "ablandada", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
-    { "name": "Azúcar moreno", "quantity": 80, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Huevo", "quantity": 1, "unit": "unidad", "note": "grande", "icon": "egg", "image": "images/ingredients/huevo.svg" },
-    { "name": "Miel", "quantity": 2, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/miel.svg" },
-    { "name": "Pasas", "quantity": 60, "unit": "g", "icon": "bowl", "image": "images/ingredients/pasas.svg" }
+    {
+      "name": "Copos de avena",
+      "quantity": 150,
+      "unit": "g",
+      "icon": "oats",
+      "image": "images/ingredients/avena.svg"
+    },
+    {
+      "name": "Harina integral",
+      "quantity": 120,
+      "unit": "g",
+      "icon": "flour",
+      "image": "images/ingredients/harina.svg"
+    },
+    {
+      "name": "Mantequilla",
+      "quantity": 100,
+      "unit": "g",
+      "note": "ablandada",
+      "icon": "butter",
+      "image": "images/ingredients/mantequilla.svg"
+    },
+    {
+      "name": "Azúcar moreno",
+      "quantity": 80,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Huevo",
+      "quantity": 1,
+      "unit": "unidad",
+      "note": "grande",
+      "icon": "egg",
+      "image": "images/ingredients/huevo.svg"
+    },
+    {
+      "name": "Miel",
+      "quantity": 2,
+      "unit": "cucharada",
+      "icon": "honey",
+      "image": "images/ingredients/miel.svg"
+    },
+    {
+      "name": "Pasas",
+      "quantity": 60,
+      "unit": "g",
+      "icon": "bowl",
+      "image": "images/ingredients/pasas.svg"
+    }
   ],
   "steps": [
     {
@@ -57,7 +107,18 @@
     "Puedes cambiar las pasas por chips de chocolate o nueces picadas."
   ],
   "conservation": "Se conservan tiernas hasta cinco días en un tarro hermético a temperatura ambiente.",
-  "allergens": ["Gluten", "Lácteos", "Huevo"],
-  "utensils": ["Bol grande", "Bandeja de horno", "Papel de hornear", "Varillas", "Espátula"],
-  "personalNotes": "Añadir una pizca de canela a la masa antes de formar las bolitas les da ese aroma de galleta de pueblo."
+  "allergens": [
+    "Gluten",
+    "Lácteos",
+    "Huevo"
+  ],
+  "utensils": [
+    "Bol grande",
+    "Bandeja de horno",
+    "Papel de hornear",
+    "Varillas",
+    "Espátula"
+  ],
+  "personalNotes": "Añadir una pizca de canela a la masa antes de formar las bolitas les da ese aroma de galleta de pueblo.",
+  "createdAt": "2026-12-16"
 }

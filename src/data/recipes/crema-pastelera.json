@@ -1,12 +1,18 @@
 {
   "id": "crema-pastelera",
+  "slug": "crema-pastelera",
   "title": "Crema pastelera",
   "subtitle": "La crema sedosa de toda la vida para rellenar tartas, pasteles y bizcochos.",
   "description": "Una crema pastelera de verdad, con vainilla y un toque de piel de limón. El truco está en no dejar de remover y en cocerla lo suficiente para que pierda el sabor a harina cruda. Sirve como relleno o como base de otros postres.",
   "category": "cremas",
-  "tags": ["Básica", "Para rellenar"],
+  "subcategory": "Rellenos",
+  "tags": [
+    "Básica",
+    "Para rellenar"
+  ],
   "image": "images/recipes/crema-pastelera.svg",
   "imageAlt": "Ilustración de un bol de crema pastelera amarilla con varillas, vaina de vainilla y flor",
+  "gallery": [],
   "rating": 4.8,
   "prepMinutes": 10,
   "cookMinutes": 15,
@@ -17,12 +23,49 @@
   "servingsOne": "bol grande",
   "servingsLabel": "boles grandes",
   "ingredients": [
-    { "name": "Leche entera", "quantity": 500, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Yemas de huevo", "quantity": 4, "unit": "unidad", "icon": "egg", "image": "images/ingredients/huevo.svg" },
-    { "name": "Azúcar", "quantity": 110, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Maicena", "quantity": 40, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
-    { "name": "Vaina de vainilla", "quantity": 1, "unit": "unidad", "icon": "honey", "image": "images/ingredients/canela.svg" },
-    { "name": "Piel de limón", "quantity": 1, "unit": "tira", "note": "sin parte blanca", "icon": "lemon", "image": "images/ingredients/limon.svg" }
+    {
+      "name": "Leche entera",
+      "quantity": 500,
+      "unit": "ml",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Yemas de huevo",
+      "quantity": 4,
+      "unit": "unidad",
+      "icon": "egg",
+      "image": "images/ingredients/huevo.svg"
+    },
+    {
+      "name": "Azúcar",
+      "quantity": 110,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Maicena",
+      "quantity": 40,
+      "unit": "g",
+      "icon": "flour",
+      "image": "images/ingredients/harina.svg"
+    },
+    {
+      "name": "Vaina de vainilla",
+      "quantity": 1,
+      "unit": "unidad",
+      "icon": "honey",
+      "image": "images/ingredients/canela.svg"
+    },
+    {
+      "name": "Piel de limón",
+      "quantity": 1,
+      "unit": "tira",
+      "note": "sin parte blanca",
+      "icon": "lemon",
+      "image": "images/ingredients/limon.svg"
+    }
   ],
   "steps": [
     {
@@ -55,7 +98,17 @@
     "El film a contacto evita que se forme una costra seca en la superficie."
   ],
   "conservation": "Se conserva en la nevera, tapada a contacto, hasta 3 días. No la congeles si vas a usarla como relleno: pierde textura al descongelar.",
-  "allergens": ["Lácteos", "Huevo"],
-  "utensils": ["Cazo", "Bol", "Varillas manuales", "Tamizador", "Film transparente"],
-  "personalNotes": "Si te gusta el sabor a limón más marcado, añade también una cucharadita de su zumo cuando la crema ya esté fría."
+  "allergens": [
+    "Lácteos",
+    "Huevo"
+  ],
+  "utensils": [
+    "Cazo",
+    "Bol",
+    "Varillas manuales",
+    "Tamizador",
+    "Film transparente"
+  ],
+  "personalNotes": "Si te gusta el sabor a limón más marcado, añade también una cucharadita de su zumo cuando la crema ya esté fría.",
+  "createdAt": "2026-12-16"
 }

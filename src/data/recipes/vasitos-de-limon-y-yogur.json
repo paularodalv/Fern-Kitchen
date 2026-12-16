@@ -1,12 +1,18 @@
 {
   "id": "vasitos-de-limon-y-yogur",
+  "slug": "vasitos-de-limon-y-yogur",
   "title": "Vasitos de limón y yogur",
   "subtitle": "Un postre fresco, ligero y cremoso sobre una base crujiente de galleta.",
   "description": "Perfectos para terminar una comida con algo dulce sin pasarse. El contraste entre la crema de yogur y limón y la base de galleta los hace irresistibles, y se montan en cinco minutos. Solo necesitan un ratito de nevera.",
   "category": "dulce",
-  "tags": ["Sin horno", "Refrescante"],
+  "subcategory": "Postres en vaso",
+  "tags": [
+    "Sin horno",
+    "Refrescante"
+  ],
   "image": "images/recipes/vasitos-limon.svg",
   "imageAlt": "Ilustración de dos vasitos de crema de limón con base de galleta y rodajas de limón",
+  "gallery": [],
   "rating": 4.7,
   "prepMinutes": 20,
   "cookMinutes": 0,
@@ -17,12 +23,49 @@
   "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Limones", "quantity": 2, "unit": "unidad", "note": "medianos", "icon": "lemon", "image": "images/ingredients/limon.svg" },
-    { "name": "Yogur griego", "quantity": 300, "unit": "g", "icon": "bowl", "image": "images/ingredients/yogur.svg" },
-    { "name": "Nata para montar", "quantity": 200, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
-    { "name": "Azúcar glas", "quantity": 50, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Galletas", "quantity": 100, "unit": "g", "icon": "biscuit", "image": "images/ingredients/galleta.svg" },
-    { "name": "Mantequilla", "quantity": 40, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" }
+    {
+      "name": "Limones",
+      "quantity": 2,
+      "unit": "unidad",
+      "note": "medianos",
+      "icon": "lemon",
+      "image": "images/ingredients/limon.svg"
+    },
+    {
+      "name": "Yogur griego",
+      "quantity": 300,
+      "unit": "g",
+      "icon": "bowl",
+      "image": "images/ingredients/yogur.svg"
+    },
+    {
+      "name": "Nata para montar",
+      "quantity": 200,
+      "unit": "ml",
+      "icon": "cream",
+      "image": "images/ingredients/nata.svg"
+    },
+    {
+      "name": "Azúcar glas",
+      "quantity": 50,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Galletas",
+      "quantity": 100,
+      "unit": "g",
+      "icon": "biscuit",
+      "image": "images/ingredients/galleta.svg"
+    },
+    {
+      "name": "Mantequilla",
+      "quantity": 40,
+      "unit": "g",
+      "icon": "butter",
+      "image": "images/ingredients/mantequilla.svg"
+    }
   ],
   "steps": [
     {
@@ -51,7 +94,17 @@
     "Sirve los vasitos bien fríos: el contraste con la base crujiente es mucho más evidente."
   ],
   "conservation": "Se conservan en la nevera, tapados, hasta 2 días. Añade la rodaja de limón justo antes de servir para que no amargue.",
-  "allergens": ["Gluten", "Lácteos"],
-  "utensils": ["Cuatro vasos", "Bol", "Varillas eléctricas", "Cuchara", "Rallador"],
-  "personalNotes": "Una pizca de sal marina en la base de galleta hace que el sabor a mantequilla y limón destaque mucho más."
+  "allergens": [
+    "Gluten",
+    "Lácteos"
+  ],
+  "utensils": [
+    "Cuatro vasos",
+    "Bol",
+    "Varillas eléctricas",
+    "Cuchara",
+    "Rallador"
+  ],
+  "personalNotes": "Una pizca de sal marina en la base de galleta hace que el sabor a mantequilla y limón destaque mucho más.",
+  "createdAt": "2026-12-16"
 }

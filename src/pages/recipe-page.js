@@ -1,6 +1,6 @@
 import { icon, doodle } from '../js/icons.js';
-import { escapeHtml, formatRating, formatTime, normalizeText } from '../js/format.js';
-import { asset } from '../js/data.js';
+import { escapeHtml, formatDate, formatRating, formatTime, normalizeText } from '../js/format.js';
+import { asset, DEFAULT_RECIPE_IMAGE } from '../js/data.js';
 import { isFavorite } from '../js/favorites.js';
 
 /* --------------------------------------------------------------------------
@@ -79,15 +79,16 @@ function normalizeIngredient(ingredient = {}) {
 
   const scalable = typeof quantity === 'number' && quantity > 0;
   const originalAmount = scalable
-    ? ingredient.amount ?? formatAmount(quantity, unit)
-    : ingredient.amount ?? 'Al gusto';
+    ? ingredient.amount || formatAmount(quantity, unit)
+    : ingredient.amount || 'Al gusto';
 
   return { ...ingredient, quantity, unit, scalable, originalAmount };
 }
 
 function formatPrice(value) {
+  if (value === null || value === undefined || value === '') return '';
   const price = Number(value);
-  if (!Number.isFinite(price)) return '';
+  if (!Number.isFinite(price) || price <= 0) return '';
   return price.toLocaleString('es-ES', {
     style: 'currency',
     currency: 'EUR',
@@ -100,6 +101,7 @@ function getServingsLabel(recipe, count) {
   if (count === 1) {
     if (recipe.servingsOne) return recipe.servingsOne;
     const plural = recipe.servingsLabel ?? 'porciones';
+    if (/iones$/i.test(plural)) return `${plural.slice(0, -5)}ión`;
     return plural.endsWith('s') ? plural.slice(0, -1) : plural;
   }
   return recipe.servingsLabel ?? 'porciones';
@@ -168,17 +170,18 @@ function renderAdditionalInfo(recipe) {
     );
   }
 
+  // Solo se muestran los apartados opcionales que tienen contenido real.
   const allergens = recipe.allergens ?? [];
-  cards.push(
-    renderInfoCard({
-      tone: 'allergens',
-      iconName: 'alert',
-      title: 'Alérgenos',
-      content: allergens.length
-        ? renderInfoChips(allergens)
-        : '<p>Sin alérgenos destacados.</p>',
-    }),
-  );
+  if (allergens.length) {
+    cards.push(
+      renderInfoCard({
+        tone: 'allergens',
+        iconName: 'alert',
+        title: 'Alérgenos',
+        content: renderInfoChips(allergens),
+      }),
+    );
+  }
 
   if (recipe.utensils?.length) {
     cards.push(
@@ -217,10 +220,60 @@ export function RecipePage({ recipe, category }) {
   const baseLabel = getServingsLabel(recipe, baseServings);
 
   const hasRating = Number(recipe.rating) > 0;
-  const prepText = Number(recipe.prepMinutes) > 0 ? formatTime(recipe.prepMinutes) : '—';
-  const cookText = Number(recipe.cookMinutes) > 0 ? formatTime(recipe.cookMinutes) : 'Sin cocción';
+  const prepText = Number(recipe.prepMinutes) > 0 ? formatTime(recipe.prepMinutes) : '';
+  const cookText = Number(recipe.cookMinutes) > 0 ? formatTime(recipe.cookMinutes) : '';
   const totalTime = formatTime(recipe.timeMinutes || Number(recipe.prepMinutes) + Number(recipe.cookMinutes));
   const price = formatPrice(recipe.approxPrice);
+  const subcategory = recipe.subcategory ?? '';
+  const gallery = recipe.gallery ?? [];
+  const createdLabel = formatDate(recipe.createdAt);
+  const additionalInfo = renderAdditionalInfo(recipe);
+  const hasAdditionalInfo = Boolean(additionalInfo.trim());
+
+  const facts = [
+    hasRating
+      ? `<li class="recipe-fact recipe-fact--rating">
+          <span class="recipe-fact__icon">${icon('star')}</span>
+          <span class="recipe-fact__text">
+            <span class="recipe-fact__label">Valoración</span>
+            <strong class="recipe-fact__value">${formatRating(recipe.rating)}<span class="recipe-fact__max"> / 5</span></strong>
+          </span>
+        </li>`
+      : '',
+    totalTime
+      ? `<li class="recipe-fact">
+          <span class="recipe-fact__icon">${icon('clock')}</span>
+          <span class="recipe-fact__text">
+            <span class="recipe-fact__label">Tiempo total</span>
+            <strong class="recipe-fact__value">${escapeHtml(totalTime)}</strong>
+          </span>
+        </li>`
+      : '',
+    prepText
+      ? `<li class="recipe-fact">
+          <span class="recipe-fact__icon">${icon('whisk')}</span>
+          <span class="recipe-fact__text">
+            <span class="recipe-fact__label">Preparación</span>
+            <strong class="recipe-fact__value">${escapeHtml(prepText)}</strong>
+          </span>
+        </li>`
+      : '',
+    cookText
+      ? `<li class="recipe-fact">
+          <span class="recipe-fact__icon">${icon('flame')}</span>
+          <span class="recipe-fact__text">
+            <span class="recipe-fact__label">Cocción</span>
+            <strong class="recipe-fact__value">${escapeHtml(cookText)}</strong>
+          </span>
+        </li>`
+      : '',
+  ]
+    .filter(Boolean)
+    .join('');
+
+  const factsBlock = facts
+    ? `<ul class="recipe-facts" role="list" aria-label="Datos principales de la receta">${facts}</ul>`
+    : '';
 
   const tags = recipe.tags?.length
     ? `<ul class="tag-row" role="list" aria-label="Etiquetas de la receta">
@@ -265,6 +318,7 @@ export function RecipePage({ recipe, category }) {
           <img
             class="recipe-hero__img"
             src="${escapeHtml(asset(recipe.image))}"
+            data-fallback-image="${escapeHtml(asset(DEFAULT_RECIPE_IMAGE))}"
             alt="${escapeHtml(recipe.imageAlt ?? recipe.title)}"
             width="600"
             height="480"
@@ -276,47 +330,25 @@ export function RecipePage({ recipe, category }) {
 
       <div class="container recipe__body">
         <header class="recipe__intro">
-          <span class="pill pill--category recipe__category">
-            ${icon(category?.icon ?? 'bowl')} ${escapeHtml(categoryName)}
-          </span>
-          <h1 class="recipe__title">${escapeHtml(recipe.title)}</h1>
-          <p class="recipe__subtitle">${escapeHtml(recipe.subtitle)}</p>
-          ${tags}
-
-          <ul class="recipe-facts" role="list" aria-label="Datos principales de la receta">
+          <div class="recipe__eyebrow">
+            <span class="pill pill--category recipe__category">
+              ${icon(category?.icon ?? 'bowl')} ${escapeHtml(categoryName)}
+            </span>
             ${
-              hasRating
-                ? `<li class="recipe-fact recipe-fact--rating">
-                    <span class="recipe-fact__icon">${icon('star')}</span>
-                    <span class="recipe-fact__text">
-                      <span class="recipe-fact__label">Valoración</span>
-                      <strong class="recipe-fact__value">${formatRating(recipe.rating)}<span class="recipe-fact__max"> / 5</span></strong>
-                    </span>
-                  </li>`
+              subcategory
+                ? `<span class="pill pill--soft recipe__subcategory">${icon('whisk')} ${escapeHtml(subcategory)}</span>`
                 : ''
             }
-            <li class="recipe-fact">
-              <span class="recipe-fact__icon">${icon('clock')}</span>
-              <span class="recipe-fact__text">
-                <span class="recipe-fact__label">Tiempo total</span>
-                <strong class="recipe-fact__value">${escapeHtml(totalTime)}</strong>
-              </span>
-            </li>
-            <li class="recipe-fact">
-              <span class="recipe-fact__icon">${icon('whisk')}</span>
-              <span class="recipe-fact__text">
-                <span class="recipe-fact__label">Preparación</span>
-                <strong class="recipe-fact__value">${escapeHtml(prepText)}</strong>
-              </span>
-            </li>
-            <li class="recipe-fact">
-              <span class="recipe-fact__icon">${icon('flame')}</span>
-              <span class="recipe-fact__text">
-                <span class="recipe-fact__label">Cocción</span>
-                <strong class="recipe-fact__value">${escapeHtml(cookText)}</strong>
-              </span>
-            </li>
-          </ul>
+          </div>
+          <h1 class="recipe__title">${escapeHtml(recipe.title)}</h1>
+          ${
+            recipe.subtitle
+              ? `<p class="recipe__subtitle">${escapeHtml(recipe.subtitle)}</p>`
+              : ''
+          }
+          ${tags}
+
+          ${factsBlock}
 
           <div class="recipe-controls">
             ${
@@ -352,6 +384,11 @@ export function RecipePage({ recipe, category }) {
               </button>
             </div>
           </div>
+          ${
+            createdLabel
+              ? `<p class="recipe__date">${icon('clock')} Creada el ${escapeHtml(createdLabel)}</p>`
+              : ''
+          }
         </header>
 
         <section class="recipe-panel recipe-panel--ingredients" aria-labelledby="ingredients-title">
@@ -413,14 +450,55 @@ export function RecipePage({ recipe, category }) {
           </ul>
         </section>
 
-        <div class="recipe-columns">
+        ${
+          gallery.length
+            ? `<section class="recipe-panel recipe-panel--gallery" aria-labelledby="gallery-title">
+                <div class="recipe-panel__head">
+                  <h2 class="recipe-panel__title" id="gallery-title">Galería</h2>
+                </div>
+                <ul class="gallery-grid" role="list">
+                  ${gallery
+                    .map(
+                      (item) => `
+                        <li class="gallery-item">
+                          <figure class="gallery-figure">
+                            <img
+                              class="gallery-img"
+                              src="${escapeHtml(asset(item.image))}"
+                              data-fallback-image="${escapeHtml(asset(DEFAULT_RECIPE_IMAGE))}"
+                              alt="${escapeHtml(item.alt ?? recipe.title)}"
+                              width="600"
+                              height="480"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                            ${
+                              item.alt
+                                ? `<figcaption class="gallery-caption">${escapeHtml(item.alt)}</figcaption>`
+                                : ''
+                            }
+                          </figure>
+                        </li>
+                      `,
+                    )
+                    .join('')}
+                </ul>
+              </section>`
+            : ''
+        }
+
+        <div class="recipe-columns${hasAdditionalInfo ? '' : ' recipe-columns--single'}">
           <section class="recipe-panel recipe-panel--steps" aria-labelledby="steps-title">
             <div class="recipe-panel__head">
               <h2 class="recipe-panel__title" id="steps-title">Elaboración</h2>
-              <span class="pill pill--soft">${icon('clock')} ${escapeHtml(totalTime)}</span>
+              ${totalTime ? `<span class="pill pill--soft">${icon('clock')} ${escapeHtml(totalTime)}</span>` : ''}
             </div>
 
-            <p class="recipe-panel__lead">${escapeHtml(recipe.description)}</p>
+            ${
+              recipe.description
+                ? `<p class="recipe-panel__lead">${escapeHtml(recipe.description)}</p>`
+                : ''
+            }
 
             <ol class="step-list">
               ${steps
@@ -452,16 +530,20 @@ export function RecipePage({ recipe, category }) {
             </ol>
           </section>
 
-          <aside class="recipe__aside" aria-label="Información adicional">
-            <section class="recipe-panel recipe-panel--extra" aria-labelledby="extra-title">
-              <div class="recipe-panel__head">
-                <h2 class="recipe-panel__title" id="extra-title">Información adicional</h2>
-              </div>
-              <div class="info-grid">
-                ${renderAdditionalInfo(recipe)}
-              </div>
-            </section>
-          </aside>
+          ${
+            hasAdditionalInfo
+              ? `<aside class="recipe__aside" aria-label="Información adicional">
+                  <section class="recipe-panel recipe-panel--extra" aria-labelledby="extra-title">
+                    <div class="recipe-panel__head">
+                      <h2 class="recipe-panel__title" id="extra-title">Información adicional</h2>
+                    </div>
+                    <div class="info-grid">
+                      ${additionalInfo}
+                    </div>
+                  </section>
+                </aside>`
+              : ''
+          }
         </div>
 
         <section class="recipe-actions" aria-label="Acciones de la receta">

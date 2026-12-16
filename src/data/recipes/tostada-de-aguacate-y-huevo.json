@@ -1,13 +1,19 @@
 {
   "id": "tostada-de-aguacate-y-huevo",
+  "slug": "tostada-de-aguacate-y-huevo",
   "title": "Tostada de aguacate y huevo",
   "subtitle": "Pan crujiente, aguacate cremoso y un huevo mollet con su yema líquida.",
   "description": "El desayuno o la cena rápida que nunca falla. Una buena rebanada de pan de hogaza, aguacate machacado con un toque de limón y un huevo pochado que corona la tostada. Lista en menos de quince minutos.",
   "category": "salado",
-  "tags": ["Rápida", "Salado"],
+  "subcategory": "Tostadas",
+  "tags": [
+    "Rápida",
+    "Salado"
+  ],
   "featured": true,
   "image": "images/recipes/tostada-aguacate.svg",
   "imageAlt": "Ilustración de una tostada de pan con aguacate, huevo pochado y semillas de sésamo",
+  "gallery": [],
   "rating": 4.6,
   "prepMinutes": 10,
   "cookMinutes": 5,
@@ -18,13 +24,57 @@
   "servingsOne": "tostada",
   "servingsLabel": "tostadas",
   "ingredients": [
-    { "name": "Pan de hogaza", "quantity": 2, "unit": "rebanada", "note": "gruesa", "icon": "toast", "image": "images/ingredients/pan.svg" },
-    { "name": "Aguacate maduro", "quantity": 1, "unit": "unidad", "icon": "bowl", "image": "images/ingredients/aguacate.svg" },
-    { "name": "Huevos", "quantity": 2, "unit": "unidad", "note": "medianos", "icon": "egg", "image": "images/ingredients/huevo.svg" },
-    { "name": "Aceite de oliva", "quantity": 1, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/aceite.svg" },
-    { "name": "Zumo de limón", "quantity": 1, "unit": "chorrito", "icon": "lemon", "image": "images/ingredients/limon.svg" },
-    { "name": "Semillas de sésamo", "quantity": 1, "unit": "cucharadita", "icon": "oats", "image": "images/ingredients/semillas.svg" },
-    { "name": "Sal y pimienta", "quantity": null, "amount": "Al gusto", "icon": "sugar", "image": "images/ingredients/sal.svg" }
+    {
+      "name": "Pan de hogaza",
+      "quantity": 2,
+      "unit": "rebanada",
+      "note": "gruesa",
+      "icon": "toast",
+      "image": "images/ingredients/pan.svg"
+    },
+    {
+      "name": "Aguacate maduro",
+      "quantity": 1,
+      "unit": "unidad",
+      "icon": "bowl",
+      "image": "images/ingredients/aguacate.svg"
+    },
+    {
+      "name": "Huevos",
+      "quantity": 2,
+      "unit": "unidad",
+      "note": "medianos",
+      "icon": "egg",
+      "image": "images/ingredients/huevo.svg"
+    },
+    {
+      "name": "Aceite de oliva",
+      "quantity": 1,
+      "unit": "cucharada",
+      "icon": "honey",
+      "image": "images/ingredients/aceite.svg"
+    },
+    {
+      "name": "Zumo de limón",
+      "quantity": 1,
+      "unit": "chorrito",
+      "icon": "lemon",
+      "image": "images/ingredients/limon.svg"
+    },
+    {
+      "name": "Semillas de sésamo",
+      "quantity": 1,
+      "unit": "cucharadita",
+      "icon": "oats",
+      "image": "images/ingredients/semillas.svg"
+    },
+    {
+      "name": "Sal y pimienta",
+      "quantity": null,
+      "amount": "Al gusto",
+      "icon": "sugar",
+      "image": "images/ingredients/sal.svg"
+    }
   ],
   "steps": [
     {
@@ -53,7 +103,18 @@
     "Tuesta el pan justo antes de montar para que no se ablande con el aguacate."
   ],
   "conservation": "Se toma recién hecha. Si sobra aguacate machacado, guárdalo tapado a contacto con film y con unas gotas de limón en la nevera hasta 24 horas.",
-  "allergens": ["Gluten", "Huevo", "Sésamo"],
-  "utensils": ["Tostadora", "Cazo", "Espumadera", "Tenedor", "Cuchillo de sierra"],
-  "personalNotes": "Unas escamas de guindilla o unas gotas de aceite de sésamo tostado convierten esta tostada en algo muy especial."
+  "allergens": [
+    "Gluten",
+    "Huevo",
+    "Sésamo"
+  ],
+  "utensils": [
+    "Tostadora",
+    "Cazo",
+    "Espumadera",
+    "Tenedor",
+    "Cuchillo de sierra"
+  ],
+  "personalNotes": "Unas escamas de guindilla o unas gotas de aceite de sésamo tostado convierten esta tostada en algo muy especial.",
+  "createdAt": "2026-12-16"
 }

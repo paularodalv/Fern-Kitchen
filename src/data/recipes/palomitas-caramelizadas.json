@@ -1,12 +1,18 @@
 {
   "id": "palomitas-caramelizadas",
+  "slug": "palomitas-caramelizadas",
   "title": "Palomitas caramelizadas",
   "subtitle": "Crujientes, dulces y con ese punto de caramelo que huele a cine en casa.",
   "description": "Una tarde de película pide palomitas caseras. Aquí se hacen en sartén con azúcar moreno y mantequilla, sin necesidad de horno ni de máquinas especiales. El truco es no remover mientras sube el caramelo.",
   "category": "otros",
-  "tags": ["Sin horno", "Para picar"],
+  "subcategory": "Aperitivos dulces",
+  "tags": [
+    "Sin horno",
+    "Para picar"
+  ],
   "image": "images/recipes/palomitas-caramelo.svg",
   "imageAlt": "Ilustración de un cubo de palomitas caramelizadas con granos de maíz alrededor",
+  "gallery": [],
   "rating": 4.4,
   "prepMinutes": 5,
   "cookMinutes": 10,
@@ -17,11 +23,41 @@
   "servingsOne": "porción",
   "servingsLabel": "porciones",
   "ingredients": [
-    { "name": "Maíz para palomitas", "quantity": 80, "unit": "g", "icon": "oats", "image": "images/ingredients/maiz.svg" },
-    { "name": "Azúcar moreno", "quantity": 60, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Mantequilla", "quantity": 30, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
-    { "name": "Agua", "quantity": 1, "unit": "cucharada", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Sal", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/sal.svg" }
+    {
+      "name": "Maíz para palomitas",
+      "quantity": 80,
+      "unit": "g",
+      "icon": "oats",
+      "image": "images/ingredients/maiz.svg"
+    },
+    {
+      "name": "Azúcar moreno",
+      "quantity": 60,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Mantequilla",
+      "quantity": 30,
+      "unit": "g",
+      "icon": "butter",
+      "image": "images/ingredients/mantequilla.svg"
+    },
+    {
+      "name": "Agua",
+      "quantity": 1,
+      "unit": "cucharada",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Sal",
+      "quantity": 1,
+      "unit": "pizca",
+      "icon": "sugar",
+      "image": "images/ingredients/sal.svg"
+    }
   ],
   "steps": [
     {
@@ -50,7 +86,15 @@
     "El caramelo se vuelve muy caliente; espera unos minutos antes de separar los racimos con las manos."
   ],
   "conservation": "Se conservan crujientes hasta 3 días en un tarro hermético a temperatura ambiente. Si se ablandan, extiéndelas en una bandeja y hornéalas 5 minutos a 150 °C.",
-  "allergens": ["Lácteos"],
-  "utensils": ["Sartén grande con tapa", "Espátula", "Papel de hornear", "Cuenco para servir"],
-  "personalNotes": "Si te gusta el contraste dulce-salado, añade una pizca extra de sal en escamas justo al sacarlas de la sartén."
+  "allergens": [
+    "Lácteos"
+  ],
+  "utensils": [
+    "Sartén grande con tapa",
+    "Espátula",
+    "Papel de hornear",
+    "Cuenco para servir"
+  ],
+  "personalNotes": "Si te gusta el contraste dulce-salado, añade una pizca extra de sal en escamas justo al sacarlas de la sartén.",
+  "createdAt": "2026-12-16"
 }

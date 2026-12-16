@@ -1,65 +1,81 @@
 import siteData from '../data/site.json';
 import categoriesData from '../data/categories.json';
 import { normalizeText } from './format.js';
+import {
+  DEFAULT_RECIPE_IMAGE,
+  formatIssues,
+  normalizeRecipeCatalog,
+} from './recipe-schema.js';
 
 // Cada receta es un JSON independiente dentro de src/data/recipes/.
 // Al añadir un archivo nuevo, Vite lo incluye automáticamente en el build.
+// La plantilla vive fuera de esta carpeta (_plantilla-receta.json) para que
+// no se cargue como si fuera una receta real.
 const recipeFiles = import.meta.glob('../data/recipes/*.json', {
   eager: true,
   import: 'default',
 });
 
-function slugify(value = '') {
-  return normalizeText(value)
-    .trim()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
-}
-
-function normalizeRecipe(recipe) {
-  const normalized = {
-    rating: 0,
-    prepMinutes: 0,
-    cookMinutes: 0,
-    tags: [],
-    featured: false,
-    ingredients: [],
-    steps: [],
-    tips: [],
-    observations: [],
-    allergens: [],
-    utensils: [],
-    personalNotes: '',
-    ...recipe,
-  };
-
-  // Compatibilidad con recetas antiguas que solo tenían `notes` y `timeMinutes`.
-  if (!normalized.tips?.length && recipe.notes?.length) {
-    normalized.tips = recipe.notes;
-  }
-  if (!normalized.timeMinutes) {
-    normalized.timeMinutes = Number(normalized.prepMinutes) + Number(normalized.cookMinutes);
-  }
-
-  // Cada receta se identifica por su slug; si falta `id`, se genera del título.
-  normalized.id = recipe.id ? String(recipe.id) : slugify(recipe.title);
-
-  return normalized;
-}
-
-const recipes = Object.values(recipeFiles)
-  .map(normalizeRecipe)
-  .sort((a, b) => a.title.localeCompare(b.title, 'es'));
-
 export const site = siteData;
 export const categories = categoriesData.items;
+
+const recipeEntries = Object.entries(recipeFiles)
+  .map(([path, data]) => ({
+    source: path.split('/').pop() ?? path,
+    data,
+  }))
+  .sort((a, b) => a.source.localeCompare(b.source, 'es'));
+
+const catalog = normalizeRecipeCatalog(recipeEntries, {
+  categoryIds: categories.map((category) => category.id),
+  fallbackImage: DEFAULT_RECIPE_IMAGE,
+});
+
+const recipes = [...catalog.recipes].sort((a, b) => a.title.localeCompare(b.title, 'es'));
+
+// Avisos y errores de validación del catálogo (también los revisa
+// `npm run validate:recipes` antes de cada build).
+export const recipeDataIssues = catalog.issues;
+export { DEFAULT_RECIPE_IMAGE };
+
+if (import.meta.env.DEV && recipeDataIssues.length) {
+  console.warn(`[recetas] Se han encontrado avisos en los datos:\n${formatIssues(recipeDataIssues)}`);
+}
 
 export function getRecipes() {
   return recipes;
 }
 
+export function getRecipeDataIssues() {
+  return [...recipeDataIssues];
+}
+
+/** Busca una receta por su slug público (el que usan las URLs). */
+export function getRecipeBySlug(slug) {
+  const key = String(slug ?? '').trim();
+  if (!key) return null;
+  return recipes.find((recipe) => recipe.slug === key) ?? null;
+}
+
+/** Busca una receta por su id interno (usado por favoritos y compatibilidad). */
 export function getRecipeById(id) {
-  return recipes.find((recipe) => recipe.id === id) ?? null;
+  const key = String(id ?? '').trim();
+  if (!key) return null;
+  return recipes.find((recipe) => recipe.id === key) ?? null;
+}
+
+/**
+ * Resuelve una receta a partir del valor de la URL.
+ * Acepta el slug público y, por compatibilidad, el id interno.
+ */
+export function resolveRecipe(identifier) {
+  const key = String(identifier ?? '').trim();
+  if (!key) return null;
+  return (
+    recipes.find((recipe) => recipe.slug === key) ??
+    recipes.find((recipe) => recipe.id === key) ??
+    null
+  );
 }
 
 export function getCategoryById(id) {
@@ -88,8 +104,18 @@ export function asset(path = '') {
 export function buildSearchText(recipe) {
   const categoryName = getCategoryById(recipe.category)?.name ?? '';
   const ingredients = (recipe.ingredients ?? []).map((ingredient) => ingredient.name);
+  const steps = (recipe.steps ?? []).map((step) => step.title);
   return normalizeText(
-    [recipe.title, recipe.subtitle, categoryName, ...(recipe.tags ?? []), ...ingredients].join(' '),
+    [
+      recipe.title,
+      recipe.subtitle,
+      recipe.description,
+      categoryName,
+      recipe.subcategory,
+      ...(recipe.tags ?? []),
+      ...ingredients,
+      ...steps,
+    ].join(' '),
   );
 }
 

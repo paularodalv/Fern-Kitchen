@@ -1,0 +1,86 @@
+{
+  "id": "mi-receta-nueva",
+  "slug": "mi-receta-nueva",
+  "title": "Nombre de la receta",
+  "subtitle": "Una frase corta que resume la receta.",
+  "description": "Texto de presentación que aparece sobre los pasos de elaboración.",
+  "category": "dulce",
+  "subcategory": "Tartas",
+  "image": "images/recipes/mi-receta-nueva.jpg",
+  "imageAlt": "Descripción de la fotografía principal para lectores de pantalla",
+  "gallery": [
+    {
+      "image": "images/recipes/mi-receta-nueva-galeria-1.jpg",
+      "alt": "Descripción de la primera fotografía de la galería"
+    },
+    {
+      "image": "images/recipes/mi-receta-nueva-galeria-2.jpg",
+      "alt": "Descripción de la segunda fotografía de la galería"
+    }
+  ],
+  "rating": 4.5,
+  "prepMinutes": 20,
+  "cookMinutes": 15,
+  "timeMinutes": 35,
+  "difficulty": "Fácil",
+  "approxPrice": 4.5,
+  "servings": 4,
+  "servingsOne": "porción",
+  "servingsLabel": "porciones",
+  "ingredients": [
+    {
+      "name": "Ingrediente con cantidad",
+      "quantity": 200,
+      "unit": "g",
+      "note": "maduro o al punto, opcional",
+      "icon": "flour",
+      "image": "images/ingredients/harina.svg"
+    },
+    {
+      "name": "Ingrediente al gusto",
+      "quantity": null,
+      "unit": "",
+      "amount": "Al gusto",
+      "note": "opcional",
+      "icon": "sugar",
+      "image": ""
+    }
+  ],
+  "steps": [
+    {
+      "title": "Título del primer paso",
+      "text": "Explicación clara y concisa de lo que hay que hacer.",
+      "image": "images/recipes/mi-receta-nueva-paso-1.jpg",
+      "imageAlt": "Descripción de la fotografía del primer paso"
+    },
+    {
+      "title": "Título del segundo paso",
+      "text": "Otro paso de la elaboración, sin fotografía si no hace falta.",
+      "image": "",
+      "imageAlt": ""
+    }
+  ],
+  "tips": [
+    "Consejo útil que se mostrará en el apartado «Consejos»."
+  ],
+  "observations": [
+    "Observación sobre el proceso o el resultado, opcional."
+  ],
+  "conservation": "Cómo se conserva la receta y durante cuánto tiempo.",
+  "allergens": [
+    "Gluten",
+    "Lácteos",
+    "Huevo"
+  ],
+  "utensils": [
+    "Bol grande",
+    "Varillas"
+  ],
+  "personalNotes": "Nota personal o variación de la receta.",
+  "tags": [
+    "Fácil",
+    "Sin horno"
+  ],
+  "featured": false,
+  "createdAt": "2026-12-16"
+}

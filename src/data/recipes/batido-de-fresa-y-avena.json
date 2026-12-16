@@ -1,12 +1,18 @@
 {
   "id": "batido-de-fresa-y-avena",
+  "slug": "batido-de-fresa-y-avena",
   "title": "Batido de fresa y avena",
   "subtitle": "Cremoso, natural y listo en cinco minutos: un desayuno completo en vaso.",
   "description": "Un batido espeso gracias a la avena y al plátano, con el dulzor justo de la fresa. Es mi desayuno de los días con prisa y también el capricho perfecto para una merienda de domingo.",
   "category": "bebidas",
-  "tags": ["Rápido", "Sin azúcar añadido"],
+  "subcategory": "Batidos",
+  "tags": [
+    "Rápido",
+    "Sin azúcar añadido"
+  ],
   "image": "images/recipes/batido-fresa.svg",
   "imageAlt": "Ilustración de un vaso de batido rosa de fresa con fresas y un sorbo de avena",
+  "gallery": [],
   "rating": 4.5,
   "prepMinutes": 10,
   "cookMinutes": 0,
@@ -17,12 +23,49 @@
   "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Fresas maduras", "quantity": 200, "unit": "g", "icon": "strawberry", "image": "images/ingredients/fresa.svg" },
-    { "name": "Plátano", "quantity": 1, "unit": "unidad", "note": "mediano", "icon": "banana", "image": "images/ingredients/platano.svg" },
-    { "name": "Copos de avena", "quantity": 30, "unit": "g", "icon": "oats", "image": "images/ingredients/avena.svg" },
-    { "name": "Leche", "quantity": 300, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Yogur natural", "quantity": 1, "unit": "unidad", "icon": "bowl", "image": "images/ingredients/yogur.svg" },
-    { "name": "Miel", "quantity": 1, "unit": "cucharadita", "icon": "honey", "image": "images/ingredients/miel.svg" }
+    {
+      "name": "Fresas maduras",
+      "quantity": 200,
+      "unit": "g",
+      "icon": "strawberry",
+      "image": "images/ingredients/fresa.svg"
+    },
+    {
+      "name": "Plátano",
+      "quantity": 1,
+      "unit": "unidad",
+      "note": "mediano",
+      "icon": "banana",
+      "image": "images/ingredients/platano.svg"
+    },
+    {
+      "name": "Copos de avena",
+      "quantity": 30,
+      "unit": "g",
+      "icon": "oats",
+      "image": "images/ingredients/avena.svg"
+    },
+    {
+      "name": "Leche",
+      "quantity": 300,
+      "unit": "ml",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Yogur natural",
+      "quantity": 1,
+      "unit": "unidad",
+      "icon": "bowl",
+      "image": "images/ingredients/yogur.svg"
+    },
+    {
+      "name": "Miel",
+      "quantity": 1,
+      "unit": "cucharadita",
+      "icon": "honey",
+      "image": "images/ingredients/miel.svg"
+    }
   ],
   "steps": [
     {
@@ -51,7 +94,16 @@
     "La avena hace de espesante natural: cuanto más tiempo esté en remojo, más cremoso quedará."
   ],
   "conservation": "Se toma recién hecho para que no se separen los ingredientes. Si sobra, guárdalo en un tarro cerrado en la nevera un máximo de 24 horas y agítalo antes de beber.",
-  "allergens": ["Lácteos", "Gluten (avena)"],
-  "utensils": ["Batidora de vaso", "Cuchillo", "Tabla de cortar", "Dos vasos altos"],
-  "personalNotes": "Un cuarto de aguacate o una cucharadita de semillas de chía lo convierten en un desayuno todavía más saciante."
+  "allergens": [
+    "Lácteos",
+    "Gluten (avena)"
+  ],
+  "utensils": [
+    "Batidora de vaso",
+    "Cuchillo",
+    "Tabla de cortar",
+    "Dos vasos altos"
+  ],
+  "personalNotes": "Un cuarto de aguacate o una cucharadita de semillas de chía lo convierten en un desayuno todavía más saciante.",
+  "createdAt": "2026-12-16"
 }

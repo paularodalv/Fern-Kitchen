@@ -1,13 +1,19 @@
 {
   "id": "cafe-bombon",
+  "slug": "cafe-bombon",
   "title": "Café bombón",
   "subtitle": "El contraste dulce de la leche condensada con un café espresso intenso.",
   "description": "El clásico valenciano en versión casera: una base generosa de leche condensada, café recién hecho y una capa de espuma cremosa. Se prepara en un momento y queda precioso en vaso de cristal.",
   "category": "cafes",
-  "tags": ["Rápido", "Con café"],
+  "subcategory": "Cafés con leche",
+  "tags": [
+    "Rápido",
+    "Con café"
+  ],
   "featured": true,
   "image": "images/recipes/cafe-bombon.svg",
   "imageAlt": "Ilustración de un vaso de café bombón con capas de leche condensada y café, granos de café y canela",
+  "gallery": [],
   "rating": 4.8,
   "prepMinutes": 5,
   "cookMinutes": 3,
@@ -18,11 +24,43 @@
   "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Café espresso", "quantity": 2, "unit": "taza", "note": "pequeña", "icon": "coffee", "image": "images/ingredients/cafe.svg" },
-    { "name": "Leche condensada", "quantity": 4, "unit": "cucharada", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Leche evaporada", "quantity": 100, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Canela en polvo", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/canela.svg" },
-    { "name": "Hielo", "quantity": null, "amount": "Al gusto", "note": "opcional", "icon": "bowl", "image": "images/ingredients/hielo.svg" }
+    {
+      "name": "Café espresso",
+      "quantity": 2,
+      "unit": "taza",
+      "note": "pequeña",
+      "icon": "coffee",
+      "image": "images/ingredients/cafe.svg"
+    },
+    {
+      "name": "Leche condensada",
+      "quantity": 4,
+      "unit": "cucharada",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Leche evaporada",
+      "quantity": 100,
+      "unit": "ml",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Canela en polvo",
+      "quantity": 1,
+      "unit": "pizca",
+      "icon": "sugar",
+      "image": "images/ingredients/canela.svg"
+    },
+    {
+      "name": "Hielo",
+      "quantity": null,
+      "amount": "Al gusto",
+      "note": "opcional",
+      "icon": "bowl",
+      "image": "images/ingredients/hielo.svg"
+    }
   ],
   "steps": [
     {
@@ -51,7 +89,16 @@
     "Si lo preparas con hielo, añádelo antes del café para que no se aguade la leche condensada."
   ],
   "conservation": "Se toma recién preparado, porque la espuma pierde volumen en pocos minutos. La leche condensada sobrante se conserva en la nevera en un tarro cerrado hasta dos semanas.",
-  "allergens": ["Lácteos"],
-  "utensils": ["Cafetera espresso", "Cazo pequeño", "Varillas o espumadera", "Cuchara larga", "Dos vasos altos"],
-  "personalNotes": "Cambiar la canela por una ralladura fina de naranja o un trocito de chocolate negro en el fondo lo hace todavía más goloso."
+  "allergens": [
+    "Lácteos"
+  ],
+  "utensils": [
+    "Cafetera espresso",
+    "Cazo pequeño",
+    "Varillas o espumadera",
+    "Cuchara larga",
+    "Dos vasos altos"
+  ],
+  "personalNotes": "Cambiar la canela por una ralladura fina de naranja o un trocito de chocolate negro en el fondo lo hace todavía más goloso.",
+  "createdAt": "2026-12-16"
 }

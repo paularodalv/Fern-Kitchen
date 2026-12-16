@@ -1,13 +1,28 @@
 {
   "id": "tarta-de-fresas-y-chocolate",
+  "slug": "tarta-de-fresas-y-chocolate",
   "title": "Tarta de fresas y chocolate",
   "subtitle": "Una tarta cremosa de chocolate con fresas frescas y un baño de nata sedosa.",
   "description": "Esta tarta reúne lo mejor de un postre de domingo: una base de galleta con chocolate, una crema suave y fresas brillantes por encima. Se prepara con calma y sin horno, y mejora si reposa unas horas en la nevera.",
   "category": "dulce",
-  "tags": ["Sin horno", "Para compartir"],
+  "subcategory": "Tartas",
+  "tags": [
+    "Sin horno",
+    "Para compartir"
+  ],
   "featured": true,
   "image": "images/recipes/tarta-fresas-chocolate.svg",
   "imageAlt": "Ilustración de una tarta de chocolate cubierta de nata y fresas",
+  "gallery": [
+    {
+      "image": "images/recipes/tarta-fresas-galeria-1.svg",
+      "alt": "Porción de tarta de fresas y chocolate con nata y una fresa sobre un plato"
+    },
+    {
+      "image": "images/recipes/tarta-fresas-galeria-2.svg",
+      "alt": "Fresas, chocolate, galletas y un bol de nata para preparar la tarta"
+    }
+  ],
   "rating": 4.8,
   "prepMinutes": 35,
   "cookMinutes": 10,
@@ -18,13 +33,56 @@
   "servingsOne": "porción",
   "servingsLabel": "porciones",
   "ingredients": [
-    { "name": "Fresas", "quantity": 300, "unit": "g", "note": "maduras", "icon": "strawberry", "image": "images/ingredients/fresa.svg" },
-    { "name": "Chocolate negro", "quantity": 200, "unit": "g", "icon": "chocolate", "image": "images/ingredients/chocolate.svg" },
-    { "name": "Nata para montar", "quantity": 400, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
-    { "name": "Galletas tipo María", "quantity": 180, "unit": "g", "icon": "biscuit", "image": "images/ingredients/galleta.svg" },
-    { "name": "Mantequilla", "quantity": 70, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
-    { "name": "Azúcar glas", "quantity": 60, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
-    { "name": "Queso crema", "quantity": 150, "unit": "g", "icon": "bowl", "image": "images/ingredients/queso.svg" }
+    {
+      "name": "Fresas",
+      "quantity": 300,
+      "unit": "g",
+      "note": "maduras",
+      "icon": "strawberry",
+      "image": "images/ingredients/fresa.svg"
+    },
+    {
+      "name": "Chocolate negro",
+      "quantity": 200,
+      "unit": "g",
+      "icon": "chocolate",
+      "image": "images/ingredients/chocolate.svg"
+    },
+    {
+      "name": "Nata para montar",
+      "quantity": 400,
+      "unit": "ml",
+      "icon": "cream",
+      "image": "images/ingredients/nata.svg"
+    },
+    {
+      "name": "Galletas tipo María",
+      "quantity": 180,
+      "unit": "g",
+      "icon": "biscuit",
+      "image": "images/ingredients/galleta.svg"
+    },
+    {
+      "name": "Mantequilla",
+      "quantity": 70,
+      "unit": "g",
+      "icon": "butter",
+      "image": "images/ingredients/mantequilla.svg"
+    },
+    {
+      "name": "Azúcar glas",
+      "quantity": 60,
+      "unit": "g",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    },
+    {
+      "name": "Queso crema",
+      "quantity": 150,
+      "unit": "g",
+      "icon": "bowl",
+      "image": "images/ingredients/queso.svg"
+    }
   ],
   "steps": [
     {
@@ -57,7 +115,18 @@
     "Si no tienes molde desmontable, forra la base con papel de hornear para desmoldarla sin romperla."
   ],
   "conservation": "Se conserva en la nevera, tapada, hasta 3 días. Añade las fresas justo antes de servir para que no se ablanden.",
-  "allergens": ["Gluten", "Lácteos", "Huevo"],
-  "utensils": ["Molde desmontable de 20 cm", "Picadora o rodillo", "Varillas eléctricas", "Espátula", "Bol grande"],
-  "personalNotes": "Para una versión más intensa, usa chocolate del 70 % y añade una cucharadita de café soluble disuelto en la nata caliente."
+  "allergens": [
+    "Gluten",
+    "Lácteos",
+    "Huevo"
+  ],
+  "utensils": [
+    "Molde desmontable de 20 cm",
+    "Picadora o rodillo",
+    "Varillas eléctricas",
+    "Espátula",
+    "Bol grande"
+  ],
+  "personalNotes": "Para una versión más intensa, usa chocolate del 70 % y añade una cucharadita de café soluble disuelto en la nata caliente.",
+  "createdAt": "2026-12-16"
 }

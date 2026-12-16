@@ -1,12 +1,18 @@
 {
   "id": "masa-de-pizza-casera",
+  "slug": "masa-de-pizza-casera",
   "title": "Masa de pizza casera",
   "subtitle": "Tierna, elástica y con bordes que suben dorados en el horno.",
   "description": "Una masa básica que solo necesita tiempo y unas buenas manos. Con esta receta salen dos bases medianas o una bandeja grande de pizza casera. Se puede preparar la noche anterior y dejar fermentar en la nevera.",
   "category": "masas",
-  "tags": ["Básica", "Con levadura"],
+  "subcategory": "Masas de pizza",
+  "tags": [
+    "Básica",
+    "Con levadura"
+  ],
   "image": "images/recipes/masa-pizza.svg",
   "imageAlt": "Ilustración de una masa de pizza redonda sobre tabla de madera con tomate, albahaca y harina",
+  "gallery": [],
   "rating": 4.7,
   "prepMinutes": 75,
   "cookMinutes": 15,
@@ -17,12 +23,48 @@
   "servingsOne": "base",
   "servingsLabel": "bases",
   "ingredients": [
-    { "name": "Harina de fuerza", "quantity": 350, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
-    { "name": "Agua templada", "quantity": 210, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
-    { "name": "Levadura fresca", "quantity": 15, "unit": "g", "icon": "bread", "image": "images/ingredients/levadura.svg" },
-    { "name": "Aceite de oliva", "quantity": 1, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/aceite.svg" },
-    { "name": "Sal", "quantity": 1, "unit": "cucharadita", "icon": "sugar", "image": "images/ingredients/sal.svg" },
-    { "name": "Azúcar", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/azucar.svg" }
+    {
+      "name": "Harina de fuerza",
+      "quantity": 350,
+      "unit": "g",
+      "icon": "flour",
+      "image": "images/ingredients/harina.svg"
+    },
+    {
+      "name": "Agua templada",
+      "quantity": 210,
+      "unit": "ml",
+      "icon": "milk",
+      "image": "images/ingredients/leche.svg"
+    },
+    {
+      "name": "Levadura fresca",
+      "quantity": 15,
+      "unit": "g",
+      "icon": "bread",
+      "image": "images/ingredients/levadura.svg"
+    },
+    {
+      "name": "Aceite de oliva",
+      "quantity": 1,
+      "unit": "cucharada",
+      "icon": "honey",
+      "image": "images/ingredients/aceite.svg"
+    },
+    {
+      "name": "Sal",
+      "quantity": 1,
+      "unit": "cucharadita",
+      "icon": "sugar",
+      "image": "images/ingredients/sal.svg"
+    },
+    {
+      "name": "Azúcar",
+      "quantity": 1,
+      "unit": "pizca",
+      "icon": "sugar",
+      "image": "images/ingredients/azucar.svg"
+    }
   ],
   "steps": [
     {
@@ -55,7 +97,16 @@
     "La masa está lista cuando al presionarla con un dedo enharinado deja la marca y recupera poco a poco."
   ],
   "conservation": "La masa fermentada se conserva en la nevera, tapada, hasta 24 horas. También se puede congelar en porciones ya estiradas hasta 2 meses.",
-  "allergens": ["Gluten"],
-  "utensils": ["Bol grande", "Cuchara de madera", "Encimera o tabla", "Paño limpio", "Bandeja de horno"],
-  "personalNotes": "Un chorrito de aceite de oliva aromatizado con romero en los bordes antes de hornear le da un extra de sabor."
+  "allergens": [
+    "Gluten"
+  ],
+  "utensils": [
+    "Bol grande",
+    "Cuchara de madera",
+    "Encimera o tabla",
+    "Paño limpio",
+    "Bandeja de horno"
+  ],
+  "personalNotes": "Un chorrito de aceite de oliva aromatizado con romero en los bordes antes de hornear le da un extra de sabor.",
+  "createdAt": "2026-12-16"
 }

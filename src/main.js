@@ -5,6 +5,8 @@ import {
   categories,
   getRecipes,
   getRecipeById,
+  resolveRecipe,
+  recipeDataIssues,
   getCategoryById,
 } from './js/data.js';
 import { parseHash, startRouter } from './js/router.js';
@@ -34,6 +36,21 @@ app.innerHTML = `
 const outlet = app.querySelector('#contenido');
 initSiteHeader(app);
 updateFavoritesBadges();
+
+// Si una fotografía principal no carga (ruta rota, archivo ausente...),
+// se sustituye automáticamente por la imagen predeterminada.
+document.addEventListener(
+  'error',
+  (event) => {
+    const image = event.target;
+    if (!(image instanceof HTMLImageElement)) return;
+    const fallback = image.dataset.fallbackImage;
+    if (!fallback || image.dataset.fallbackApplied === 'true') return;
+    image.dataset.fallbackApplied = 'true';
+    image.src = fallback;
+  },
+  true,
+);
 
 // Rutas que muestran la portada (con desplazamiento opcional a una sección).
 const HOME_ROUTES = {
@@ -213,7 +230,7 @@ async function shareRecipe(button) {
   if (!recipe) return;
 
   const baseUrl = window.location.href.split('#')[0];
-  const url = `${baseUrl}#/receta/${encodeURIComponent(recipe.id)}`;
+  const url = `${baseUrl}#/receta/${encodeURIComponent(recipe.slug)}`;
   const shareData = {
     title: `${recipe.title} · ${site.name}`,
     text: recipe.subtitle ?? recipe.description ?? '',
@@ -361,7 +378,7 @@ function render(route) {
   } else if (route.type === 'recipe') {
     searchQuery = '';
     syncSearchInputs('');
-    const recipe = getRecipeById(route.id);
+    const recipe = resolveRecipe(route.id);
     cameFromInternal = previousPath !== null;
 
     if (!recipe) {
@@ -401,5 +418,12 @@ startRouter((location) => {
 
 // En desarrollo, utilidad para inspeccionar los datos desde la consola.
 if (import.meta.env.DEV) {
-  window.__recetario = { site, categories, recipes, parseHash, pluralize };
+  window.__recetario = {
+    site,
+    categories,
+    recipes,
+    recipeDataIssues,
+    parseHash,
+    pluralize,
+  };
 }
