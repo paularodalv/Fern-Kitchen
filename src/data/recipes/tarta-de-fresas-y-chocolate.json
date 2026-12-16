@@ -9,18 +9,22 @@
   "image": "images/recipes/tarta-fresas-chocolate.svg",
   "imageAlt": "Ilustración de una tarta de chocolate cubierta de nata y fresas",
   "rating": 4.8,
+  "prepMinutes": 35,
+  "cookMinutes": 10,
   "timeMinutes": 45,
   "difficulty": "Media",
+  "approxPrice": 7.2,
   "servings": 8,
+  "servingsOne": "porción",
   "servingsLabel": "porciones",
   "ingredients": [
-    { "name": "Fresas", "amount": "300 g", "icon": "strawberry" },
-    { "name": "Chocolate negro", "amount": "200 g", "icon": "chocolate" },
-    { "name": "Nata para montar", "amount": "400 ml", "icon": "cream" },
-    { "name": "Galletas tipo María", "amount": "180 g", "icon": "biscuit" },
-    { "name": "Mantequilla", "amount": "70 g", "icon": "butter" },
-    { "name": "Azúcar glas", "amount": "60 g", "icon": "sugar" },
-    { "name": "Queso crema", "amount": "150 g", "icon": "bowl" }
+    { "name": "Fresas", "quantity": 300, "unit": "g", "note": "maduras", "icon": "strawberry", "image": "images/ingredients/fresa.svg" },
+    { "name": "Chocolate negro", "quantity": 200, "unit": "g", "icon": "chocolate", "image": "images/ingredients/chocolate.svg" },
+    { "name": "Nata para montar", "quantity": 400, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
+    { "name": "Galletas tipo María", "quantity": 180, "unit": "g", "icon": "biscuit", "image": "images/ingredients/galleta.svg" },
+    { "name": "Mantequilla", "quantity": 70, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
+    { "name": "Azúcar glas", "quantity": 60, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
+    { "name": "Queso crema", "quantity": 150, "unit": "g", "icon": "bowl", "image": "images/ingredients/queso.svg" }
   ],
   "steps": [
     {
@@ -44,9 +48,16 @@
       "text": "Vierte la crema sobre la base y alisa la superficie. Refrigera al menos 4 horas y decora con las fresas laminadas justo antes de servir."
     }
   ],
-  "notes": [
+  "tips": [
     "Si el chocolate está muy caliente, la nata puede cortarse: espera a que baje a temperatura ambiente.",
     "Las fresas quedan más brillantes si las pincelas con un poco de mermelada de fresa diluida en agua."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "La tarta necesita al menos 4 horas de nevera para que la crema de chocolate asiente y se pueda cortar con limpieza.",
+    "Si no tienes molde desmontable, forra la base con papel de hornear para desmoldarla sin romperla."
+  ],
+  "conservation": "Se conserva en la nevera, tapada, hasta 3 días. Añade las fresas justo antes de servir para que no se ablanden.",
+  "allergens": ["Gluten", "Lácteos", "Huevo"],
+  "utensils": ["Molde desmontable de 20 cm", "Picadora o rodillo", "Varillas eléctricas", "Espátula", "Bol grande"],
+  "personalNotes": "Para una versión más intensa, usa chocolate del 70 % y añade una cucharadita de café soluble disuelto en la nata caliente."
 }

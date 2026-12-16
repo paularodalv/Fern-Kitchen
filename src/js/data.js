@@ -9,16 +9,42 @@ const recipeFiles = import.meta.glob('../data/recipes/*.json', {
   import: 'default',
 });
 
+function slugify(value = '') {
+  return normalizeText(value)
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 function normalizeRecipe(recipe) {
-  return {
+  const normalized = {
     rating: 0,
+    prepMinutes: 0,
+    cookMinutes: 0,
     tags: [],
     featured: false,
     ingredients: [],
     steps: [],
-    notes: [],
+    tips: [],
+    observations: [],
+    allergens: [],
+    utensils: [],
+    personalNotes: '',
     ...recipe,
   };
+
+  // Compatibilidad con recetas antiguas que solo tenían `notes` y `timeMinutes`.
+  if (!normalized.tips?.length && recipe.notes?.length) {
+    normalized.tips = recipe.notes;
+  }
+  if (!normalized.timeMinutes) {
+    normalized.timeMinutes = Number(normalized.prepMinutes) + Number(normalized.cookMinutes);
+  }
+
+  // Cada receta se identifica por su slug; si falta `id`, se genera del título.
+  normalized.id = recipe.id ? String(recipe.id) : slugify(recipe.title);
+
+  return normalized;
 }
 
 const recipes = Object.values(recipeFiles)

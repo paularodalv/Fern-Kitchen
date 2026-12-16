@@ -8,17 +8,21 @@
   "image": "images/recipes/batido-fresa.svg",
   "imageAlt": "Ilustración de un vaso de batido rosa de fresa con fresas y un sorbo de avena",
   "rating": 4.5,
+  "prepMinutes": 10,
+  "cookMinutes": 0,
   "timeMinutes": 10,
   "difficulty": "Muy fácil",
+  "approxPrice": 2.4,
   "servings": 2,
+  "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Fresas maduras", "amount": "200 g", "icon": "strawberry" },
-    { "name": "Plátano", "amount": "1 mediano", "icon": "banana" },
-    { "name": "Copos de avena", "amount": "30 g", "icon": "oats" },
-    { "name": "Leche", "amount": "300 ml", "icon": "milk" },
-    { "name": "Yogur natural", "amount": "1 unidad", "icon": "bowl" },
-    { "name": "Miel", "amount": "1 cucharadita", "icon": "honey" }
+    { "name": "Fresas maduras", "quantity": 200, "unit": "g", "icon": "strawberry", "image": "images/ingredients/fresa.svg" },
+    { "name": "Plátano", "quantity": 1, "unit": "unidad", "note": "mediano", "icon": "banana", "image": "images/ingredients/platano.svg" },
+    { "name": "Copos de avena", "quantity": 30, "unit": "g", "icon": "oats", "image": "images/ingredients/avena.svg" },
+    { "name": "Leche", "quantity": 300, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Yogur natural", "quantity": 1, "unit": "unidad", "icon": "bowl", "image": "images/ingredients/yogur.svg" },
+    { "name": "Miel", "quantity": 1, "unit": "cucharadita", "icon": "honey", "image": "images/ingredients/miel.svg" }
   ],
   "steps": [
     {
@@ -38,9 +42,16 @@
       "text": "Prueba y ajusta de dulzor. Sirve inmediatamente en dos vasos altos, con unas láminas de fresa por encima."
     }
   ],
-  "notes": [
+  "tips": [
     "Usa fresas congeladas si no es temporada: el batido quedará más frío y espeso sin necesidad de hielo.",
     "Para una versión vegana, sustituye la leche por bebida de avena y el yogur por uno de soja."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Si te queda demasiado espeso, añade leche poco a poco hasta alcanzar la textura que más te guste.",
+    "La avena hace de espesante natural: cuanto más tiempo esté en remojo, más cremoso quedará."
+  ],
+  "conservation": "Se toma recién hecho para que no se separen los ingredientes. Si sobra, guárdalo en un tarro cerrado en la nevera un máximo de 24 horas y agítalo antes de beber.",
+  "allergens": ["Lácteos", "Gluten (avena)"],
+  "utensils": ["Batidora de vaso", "Cuchillo", "Tabla de cortar", "Dos vasos altos"],
+  "personalNotes": "Un cuarto de aguacate o una cucharadita de semillas de chía lo convierten en un desayuno todavía más saciante."
 }

@@ -8,15 +8,19 @@
   "image": "images/recipes/salsa-chocolate.svg",
   "imageAlt": "Ilustración de un bol de salsa de chocolate brillante con una cuchara y trozos de chocolate",
   "rating": 4.7,
+  "prepMinutes": 3,
+  "cookMinutes": 7,
   "timeMinutes": 10,
   "difficulty": "Muy fácil",
+  "approxPrice": 3.2,
   "servings": 4,
+  "servingsOne": "ración",
   "servingsLabel": "raciones",
   "ingredients": [
-    { "name": "Chocolate negro 70 %", "amount": "150 g", "icon": "chocolate" },
-    { "name": "Nata líquida", "amount": "150 ml", "icon": "cream" },
-    { "name": "Mantequilla", "amount": "20 g", "icon": "butter" },
-    { "name": "Sal", "amount": "1 pizca", "icon": "sugar" }
+    { "name": "Chocolate negro 70 %", "quantity": 150, "unit": "g", "icon": "chocolate", "image": "images/ingredients/chocolate.svg" },
+    { "name": "Nata líquida", "quantity": 150, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
+    { "name": "Mantequilla", "quantity": 20, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
+    { "name": "Sal", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/sal.svg" }
   ],
   "steps": [
     {
@@ -32,9 +36,16 @@
       "text": "Incorpora la mantequilla y la pizca de sal y remueve hasta integrarlas. Sirve tibia o guarda en un tarro en la nevera y calienta al baño maría cuando la necesites."
     }
   ],
-  "notes": [
+  "tips": [
     "Si te queda demasiado espesa, añade una cucharada de nata caliente; si está muy líquida, un trocito más de chocolate.",
     "Aguanta hasta una semana en la nevera y se vuelve a derretir perfectamente al calor suave."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Trocea bien el chocolate antes de añadirlo a la nata: se funde de forma más uniforme y no se te quemará.",
+    "Remover desde el centro con movimientos circulares evita que se formen grumos."
+  ],
+  "conservation": "En la nevera, en un tarro hermético, se conserva hasta una semana. Para recuperarla, caliéntala al baño maría o en golpes de microondas muy cortos removiendo entre cada uno.",
+  "allergens": ["Lácteos"],
+  "utensils": ["Cazo pequeño", "Espátula", "Cuchillo", "Tabla", "Tarro hermético"],
+  "personalNotes": "Unas gotas de extracto de vainilla o una pizca de guindilla en polvo cambian por completo su carácter."
 }

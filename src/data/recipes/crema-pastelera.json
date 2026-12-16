@@ -8,17 +8,21 @@
   "image": "images/recipes/crema-pastelera.svg",
   "imageAlt": "Ilustración de un bol de crema pastelera amarilla con varillas, vaina de vainilla y flor",
   "rating": 4.8,
+  "prepMinutes": 10,
+  "cookMinutes": 15,
   "timeMinutes": 25,
   "difficulty": "Media",
+  "approxPrice": 2.6,
   "servings": 1,
-  "servingsLabel": "bol grande",
+  "servingsOne": "bol grande",
+  "servingsLabel": "boles grandes",
   "ingredients": [
-    { "name": "Leche entera", "amount": "500 ml", "icon": "milk" },
-    { "name": "Yemas de huevo", "amount": "4 unidades", "icon": "egg" },
-    { "name": "Azúcar", "amount": "110 g", "icon": "sugar" },
-    { "name": "Maicena", "amount": "40 g", "icon": "flour" },
-    { "name": "Vaina de vainilla", "amount": "1 unidad", "icon": "honey" },
-    { "name": "Piel de limón", "amount": "1 tira", "icon": "lemon" }
+    { "name": "Leche entera", "quantity": 500, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Yemas de huevo", "quantity": 4, "unit": "unidad", "icon": "egg", "image": "images/ingredients/huevo.svg" },
+    { "name": "Azúcar", "quantity": 110, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
+    { "name": "Maicena", "quantity": 40, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
+    { "name": "Vaina de vainilla", "quantity": 1, "unit": "unidad", "icon": "honey", "image": "images/ingredients/canela.svg" },
+    { "name": "Piel de limón", "quantity": 1, "unit": "tira", "note": "sin parte blanca", "icon": "lemon", "image": "images/ingredients/limon.svg" }
   ],
   "steps": [
     {
@@ -42,9 +46,16 @@
       "text": "Vierte la crema en un bol amplio y cúbrela con film transparente a contacto para que no se forme costra. Déjala enfriar a temperatura ambiente y luego en la nevera al menos dos horas."
     }
   ],
-  "notes": [
+  "tips": [
     "La maicena se integra mejor si la tamizas directamente sobre las yemas batidas.",
     "Si la crema se corta, pásala por la batidora con un poco de leche fría hasta que vuelva a quedar lisa."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Cocer la crema un minuto después del primer burbujeo es clave para que no sepa a harina cruda.",
+    "El film a contacto evita que se forme una costra seca en la superficie."
+  ],
+  "conservation": "Se conserva en la nevera, tapada a contacto, hasta 3 días. No la congeles si vas a usarla como relleno: pierde textura al descongelar.",
+  "allergens": ["Lácteos", "Huevo"],
+  "utensils": ["Cazo", "Bol", "Varillas manuales", "Tamizador", "Film transparente"],
+  "personalNotes": "Si te gusta el sabor a limón más marcado, añade también una cucharadita de su zumo cuando la crema ya esté fría."
 }

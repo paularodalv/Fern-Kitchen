@@ -19,7 +19,7 @@ import {
 import { SiteFooter } from './components/site-footer.js';
 import { HomePage, applyHomeFilters } from './pages/home-page.js';
 import { FavoritesPage } from './pages/favorites-page.js';
-import { RecipePage } from './pages/recipe-page.js';
+import { RecipePage, updateRecipeServings } from './pages/recipe-page.js';
 import { NotFoundPage } from './pages/not-found-page.js';
 
 const app = document.querySelector('#app');
@@ -75,6 +75,7 @@ function resolveRoute({ path, query }) {
 }
 
 let previousPath = null;
+let cameFromInternal = false;
 let currentRoute = null;
 let searchQuery = '';
 
@@ -158,6 +159,9 @@ function syncFavoriteButtons() {
       'aria-label',
       `${active ? 'Quitar de favoritos' : 'Añadir a favoritos'}${name ? `: ${name}` : ''}`,
     );
+
+    const label = button.querySelector('[data-favorite-label]');
+    if (label) label.textContent = active ? 'Quitar de favoritos' : 'Guardar en favoritos';
   });
 }
 
@@ -175,7 +179,99 @@ function handleFavoriteToggle(button) {
   }
 }
 
+/* --------------------------------------------------------------------------
+   Acciones de la ficha de receta: volver, raciones, imprimir y compartir
+   -------------------------------------------------------------------------- */
+function showRecipeFeedback(message) {
+  const feedback = outlet.querySelector('[data-share-feedback]');
+  if (!feedback) return;
+  feedback.textContent = message;
+  feedback.classList.add('is-visible');
+  window.clearTimeout(showRecipeFeedback.timer);
+  showRecipeFeedback.timer = window.setTimeout(() => {
+    feedback.classList.remove('is-visible');
+    feedback.textContent = '';
+  }, 4200);
+}
+
+function copyTextFallback(text) {
+  const area = document.createElement('textarea');
+  area.value = text;
+  area.setAttribute('readonly', '');
+  area.style.position = 'fixed';
+  area.style.top = '-1000px';
+  area.style.opacity = '0';
+  document.body.appendChild(area);
+  area.select();
+  const copied = document.execCommand('copy');
+  area.remove();
+  if (!copied) throw new Error('No se pudo copiar el enlace');
+}
+
+async function shareRecipe(button) {
+  const recipe = getRecipeById(button.dataset.recipeId);
+  if (!recipe) return;
+
+  const baseUrl = window.location.href.split('#')[0];
+  const url = `${baseUrl}#/receta/${encodeURIComponent(recipe.id)}`;
+  const shareData = {
+    title: `${recipe.title} · ${site.name}`,
+    text: recipe.subtitle ?? recipe.description ?? '',
+    url,
+  };
+
+  if (typeof navigator.share === 'function') {
+    try {
+      await navigator.share(shareData);
+      return;
+    } catch (error) {
+      // Si la persona cancela el panel nativo, no hay que avisar de nada.
+      if (error?.name === 'AbortError') return;
+    }
+  }
+
+  try {
+    if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(`${recipe.title} — ${url}`);
+    else copyTextFallback(`${recipe.title} — ${url}`);
+    showRecipeFeedback('Enlace de la receta copiado al portapapeles.');
+  } catch {
+    showRecipeFeedback(`Comparte esta receta: ${url}`);
+  }
+}
+
 document.addEventListener('click', (event) => {
+  const backButton = event.target.closest?.('[data-recipe-back]');
+  if (backButton) {
+    if (cameFromInternal) {
+      event.preventDefault();
+      window.history.back();
+    }
+    return;
+  }
+
+  const servingsButton = event.target.closest?.('[data-servings-step]');
+  if (servingsButton) {
+    const article = servingsButton.closest('.recipe');
+    if (!article) return;
+    const current = Number(article.dataset.servings) || Number(article.dataset.baseServings) || 1;
+    updateRecipeServings(article, current + Number(servingsButton.dataset.servingsStep));
+    return;
+  }
+
+  const printButton = event.target.closest?.('[data-print-recipe]');
+  if (printButton) {
+    event.preventDefault();
+    window.print();
+    return;
+  }
+
+  const shareButton = event.target.closest?.('[data-share-recipe]');
+  if (shareButton) {
+    event.preventDefault();
+    shareRecipe(shareButton);
+    return;
+  }
+
   const favoriteButton = event.target.closest?.('[data-favorite-toggle]');
   if (favoriteButton) {
     event.preventDefault();
@@ -266,6 +362,7 @@ function render(route) {
     searchQuery = '';
     syncSearchInputs('');
     const recipe = getRecipeById(route.id);
+    cameFromInternal = previousPath !== null;
 
     if (!recipe) {
       renderNotFound({ missingRecipe: true });
@@ -274,6 +371,8 @@ function render(route) {
         recipe,
         category: getCategoryById(recipe.category),
       });
+      const article = outlet.querySelector('.recipe');
+      if (article) updateRecipeServings(article, Number(article.dataset.baseServings));
       document.title = `${recipe.title} · ${site.name}`;
       setActiveNav(null);
       window.scrollTo({ top: 0, left: 0 });

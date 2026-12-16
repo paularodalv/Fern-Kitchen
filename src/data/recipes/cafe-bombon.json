@@ -9,16 +9,20 @@
   "image": "images/recipes/cafe-bombon.svg",
   "imageAlt": "Ilustración de un vaso de café bombón con capas de leche condensada y café, granos de café y canela",
   "rating": 4.8,
+  "prepMinutes": 5,
+  "cookMinutes": 3,
   "timeMinutes": 8,
   "difficulty": "Muy fácil",
+  "approxPrice": 1.8,
   "servings": 2,
+  "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Café espresso", "amount": "2 tazas pequeñas", "icon": "coffee" },
-    { "name": "Leche condensada", "amount": "4 cucharadas", "icon": "milk" },
-    { "name": "Leche evaporada", "amount": "100 ml", "icon": "milk" },
-    { "name": "Canela en polvo", "amount": "1 pizca", "icon": "sugar" },
-    { "name": "Hielo", "amount": "Al gusto (opcional)", "icon": "bowl" }
+    { "name": "Café espresso", "quantity": 2, "unit": "taza", "note": "pequeña", "icon": "coffee", "image": "images/ingredients/cafe.svg" },
+    { "name": "Leche condensada", "quantity": 4, "unit": "cucharada", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Leche evaporada", "quantity": 100, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Canela en polvo", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/canela.svg" },
+    { "name": "Hielo", "quantity": null, "amount": "Al gusto", "note": "opcional", "icon": "bowl", "image": "images/ingredients/hielo.svg" }
   ],
   "steps": [
     {
@@ -38,9 +42,16 @@
       "text": "Termina con la espuma de leche evaporada y una pizca de canela en polvo. Sirve inmediatamente con una cucharilla larga."
     }
   ],
-  "notes": [
+  "tips": [
     "Vierte el café muy despacio sobre la cuchilla de una cuchara para que no se mezcle con la leche condensada.",
     "Para una versión más ligera, usa leche semidesnatada caliente en lugar de leche evaporada."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Usa vasos altos y estrechos: ayudan a que las capas se mantengan separadas y el contraste se vea en la mesa.",
+    "Si lo preparas con hielo, añádelo antes del café para que no se aguade la leche condensada."
+  ],
+  "conservation": "Se toma recién preparado, porque la espuma pierde volumen en pocos minutos. La leche condensada sobrante se conserva en la nevera en un tarro cerrado hasta dos semanas.",
+  "allergens": ["Lácteos"],
+  "utensils": ["Cafetera espresso", "Cazo pequeño", "Varillas o espumadera", "Cuchara larga", "Dos vasos altos"],
+  "personalNotes": "Cambiar la canela por una ralladura fina de naranja o un trocito de chocolate negro en el fondo lo hace todavía más goloso."
 }

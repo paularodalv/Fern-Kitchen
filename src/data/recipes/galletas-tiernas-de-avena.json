@@ -9,18 +9,22 @@
   "image": "images/recipes/galletas-avena.svg",
   "imageAlt": "Ilustración de varias galletas de avena doradas con chips de chocolate",
   "rating": 4.6,
+  "prepMinutes": 15,
+  "cookMinutes": 10,
   "timeMinutes": 25,
   "difficulty": "Fácil",
+  "approxPrice": 3.6,
   "servings": 12,
+  "servingsOne": "galleta",
   "servingsLabel": "galletas",
   "ingredients": [
-    { "name": "Copos de avena", "amount": "150 g", "icon": "oats" },
-    { "name": "Harina integral", "amount": "120 g", "icon": "flour" },
-    { "name": "Mantequilla", "amount": "100 g", "icon": "butter" },
-    { "name": "Azúcar moreno", "amount": "80 g", "icon": "sugar" },
-    { "name": "Huevo", "amount": "1 grande", "icon": "egg" },
-    { "name": "Miel", "amount": "2 cucharadas", "icon": "honey" },
-    { "name": "Pasas", "amount": "60 g", "icon": "bowl" }
+    { "name": "Copos de avena", "quantity": 150, "unit": "g", "icon": "oats", "image": "images/ingredients/avena.svg" },
+    { "name": "Harina integral", "quantity": 120, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
+    { "name": "Mantequilla", "quantity": 100, "unit": "g", "note": "ablandada", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
+    { "name": "Azúcar moreno", "quantity": 80, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
+    { "name": "Huevo", "quantity": 1, "unit": "unidad", "note": "grande", "icon": "egg", "image": "images/ingredients/huevo.svg" },
+    { "name": "Miel", "quantity": 2, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/miel.svg" },
+    { "name": "Pasas", "quantity": 60, "unit": "g", "icon": "bowl", "image": "images/ingredients/pasas.svg" }
   ],
   "steps": [
     {
@@ -44,9 +48,16 @@
       "text": "Hornea entre 12 y 15 minutos, hasta que los bordes estén dorados. Deja enfriar cinco minutos en la bandeja antes de pasarlas a una rejilla."
     }
   ],
-  "notes": [
+  "tips": [
     "Si la masa te parece demasiado seca, añade una cucharada de leche; si está muy pegajosa, un poco más de harina.",
-    "Se conservan tiernas hasta cinco días en un tarro hermético."
+    "El tamaño de las bolitas marca el resultado: cuanto más pequeñas, más crujientes; cuanto más grandes, más tiernas."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Las galletas siguen reblandeciéndose al enfriarse, así que retíralas del horno cuando los bordes estén dorados aunque el centro parezca poco hecho.",
+    "Puedes cambiar las pasas por chips de chocolate o nueces picadas."
+  ],
+  "conservation": "Se conservan tiernas hasta cinco días en un tarro hermético a temperatura ambiente.",
+  "allergens": ["Gluten", "Lácteos", "Huevo"],
+  "utensils": ["Bol grande", "Bandeja de horno", "Papel de hornear", "Varillas", "Espátula"],
+  "personalNotes": "Añadir una pizca de canela a la masa antes de formar las bolitas les da ese aroma de galleta de pueblo."
 }

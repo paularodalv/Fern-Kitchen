@@ -8,17 +8,21 @@
   "image": "images/recipes/masa-pizza.svg",
   "imageAlt": "Ilustración de una masa de pizza redonda sobre tabla de madera con tomate, albahaca y harina",
   "rating": 4.7,
+  "prepMinutes": 75,
+  "cookMinutes": 15,
   "timeMinutes": 90,
   "difficulty": "Media",
+  "approxPrice": 1.9,
   "servings": 2,
+  "servingsOne": "base",
   "servingsLabel": "bases",
   "ingredients": [
-    { "name": "Harina de fuerza", "amount": "350 g", "icon": "flour" },
-    { "name": "Agua templada", "amount": "210 ml", "icon": "milk" },
-    { "name": "Levadura fresca", "amount": "15 g", "icon": "bread" },
-    { "name": "Aceite de oliva", "amount": "1 cucharada", "icon": "honey" },
-    { "name": "Sal", "amount": "1 cucharadita", "icon": "sugar" },
-    { "name": "Azúcar", "amount": "1 pizca", "icon": "sugar" }
+    { "name": "Harina de fuerza", "quantity": 350, "unit": "g", "icon": "flour", "image": "images/ingredients/harina.svg" },
+    { "name": "Agua templada", "quantity": 210, "unit": "ml", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Levadura fresca", "quantity": 15, "unit": "g", "icon": "bread", "image": "images/ingredients/levadura.svg" },
+    { "name": "Aceite de oliva", "quantity": 1, "unit": "cucharada", "icon": "honey", "image": "images/ingredients/aceite.svg" },
+    { "name": "Sal", "quantity": 1, "unit": "cucharadita", "icon": "sugar", "image": "images/ingredients/sal.svg" },
+    { "name": "Azúcar", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/azucar.svg" }
   ],
   "steps": [
     {
@@ -42,9 +46,16 @@
       "text": "Divide la masa en dos, estira cada porción sobre papel de hornear con los dedos dejando un borde más grueso y añade tus toppings favoritos. Hornea a 250 °C durante diez o doce minutos."
     }
   ],
-  "notes": [
+  "tips": [
     "Si quieres una masa más sabrosa, déjala fermentar toda la noche en la nevera y sácala una hora antes de estirarla.",
     "Precalienta el horno con la bandeja dentro para que la base reciba un golpe de calor al entrar."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "El agua debe estar templada, no caliente: si pasa de 40 °C la levadura pierde fuerza.",
+    "La masa está lista cuando al presionarla con un dedo enharinado deja la marca y recupera poco a poco."
+  ],
+  "conservation": "La masa fermentada se conserva en la nevera, tapada, hasta 24 horas. También se puede congelar en porciones ya estiradas hasta 2 meses.",
+  "allergens": ["Gluten"],
+  "utensils": ["Bol grande", "Cuchara de madera", "Encimera o tabla", "Paño limpio", "Bandeja de horno"],
+  "personalNotes": "Un chorrito de aceite de oliva aromatizado con romero en los bordes antes de hornear le da un extra de sabor."
 }

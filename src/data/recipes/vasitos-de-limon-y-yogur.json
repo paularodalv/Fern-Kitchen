@@ -8,17 +8,21 @@
   "image": "images/recipes/vasitos-limon.svg",
   "imageAlt": "Ilustración de dos vasitos de crema de limón con base de galleta y rodajas de limón",
   "rating": 4.7,
+  "prepMinutes": 20,
+  "cookMinutes": 0,
   "timeMinutes": 20,
   "difficulty": "Fácil",
+  "approxPrice": 3.4,
   "servings": 4,
+  "servingsOne": "vaso",
   "servingsLabel": "vasos",
   "ingredients": [
-    { "name": "Limones", "amount": "2 medianos", "icon": "lemon" },
-    { "name": "Yogur griego", "amount": "300 g", "icon": "bowl" },
-    { "name": "Nata para montar", "amount": "200 ml", "icon": "cream" },
-    { "name": "Azúcar glas", "amount": "50 g", "icon": "sugar" },
-    { "name": "Galletas", "amount": "100 g", "icon": "biscuit" },
-    { "name": "Mantequilla", "amount": "40 g", "icon": "butter" }
+    { "name": "Limones", "quantity": 2, "unit": "unidad", "note": "medianos", "icon": "lemon", "image": "images/ingredients/limon.svg" },
+    { "name": "Yogur griego", "quantity": 300, "unit": "g", "icon": "bowl", "image": "images/ingredients/yogur.svg" },
+    { "name": "Nata para montar", "quantity": 200, "unit": "ml", "icon": "cream", "image": "images/ingredients/nata.svg" },
+    { "name": "Azúcar glas", "quantity": 50, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
+    { "name": "Galletas", "quantity": 100, "unit": "g", "icon": "biscuit", "image": "images/ingredients/galleta.svg" },
+    { "name": "Mantequilla", "quantity": 40, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" }
   ],
   "steps": [
     {
@@ -31,16 +35,23 @@
     },
     {
       "title": "Monta la nata",
-      "text": "Monta la nata con el azúcar restante y incorpórala al yogur con movimientos suaves y envolventes para que no baje."
+      "text": "Monta la nata con el azúcar restante e incorpórala al yogur con movimientos suaves y envolventes para que no baje."
     },
     {
       "title": "Monta los vasitos",
       "text": "Reparte la crema sobre la base de galleta con una cuchara o manga pastelera. Refrigera al menos dos horas y decora con una rodaja fina de limón."
     }
   ],
-  "notes": [
+  "tips": [
     "Lava bien los limones antes de rallar la piel, ya que ahí está gran parte del aroma.",
     "Si te gusta el contraste dulce-ácido, añade una cucharadita de mermelada de limón en el fondo del vaso."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Incorpora la nata montada con movimientos envolventes y desde abajo hacia arriba para que la crema no pierda aire.",
+    "Sirve los vasitos bien fríos: el contraste con la base crujiente es mucho más evidente."
+  ],
+  "conservation": "Se conservan en la nevera, tapados, hasta 2 días. Añade la rodaja de limón justo antes de servir para que no amargue.",
+  "allergens": ["Gluten", "Lácteos"],
+  "utensils": ["Cuatro vasos", "Bol", "Varillas eléctricas", "Cuchara", "Rallador"],
+  "personalNotes": "Una pizca de sal marina en la base de galleta hace que el sabor a mantequilla y limón destaque mucho más."
 }

@@ -8,16 +8,20 @@
   "image": "images/recipes/palomitas-caramelo.svg",
   "imageAlt": "Ilustración de un cubo de palomitas caramelizadas con granos de maíz alrededor",
   "rating": 4.4,
+  "prepMinutes": 5,
+  "cookMinutes": 10,
   "timeMinutes": 15,
   "difficulty": "Fácil",
+  "approxPrice": 1.2,
   "servings": 4,
+  "servingsOne": "porción",
   "servingsLabel": "porciones",
   "ingredients": [
-    { "name": "Maíz para palomitas", "amount": "80 g", "icon": "oats" },
-    { "name": "Azúcar moreno", "amount": "60 g", "icon": "sugar" },
-    { "name": "Mantequilla", "amount": "30 g", "icon": "butter" },
-    { "name": "Agua", "amount": "1 cucharada", "icon": "milk" },
-    { "name": "Sal", "amount": "1 pizca", "icon": "sugar" }
+    { "name": "Maíz para palomitas", "quantity": 80, "unit": "g", "icon": "oats", "image": "images/ingredients/maiz.svg" },
+    { "name": "Azúcar moreno", "quantity": 60, "unit": "g", "icon": "sugar", "image": "images/ingredients/azucar.svg" },
+    { "name": "Mantequilla", "quantity": 30, "unit": "g", "icon": "butter", "image": "images/ingredients/mantequilla.svg" },
+    { "name": "Agua", "quantity": 1, "unit": "cucharada", "icon": "milk", "image": "images/ingredients/leche.svg" },
+    { "name": "Sal", "quantity": 1, "unit": "pizca", "icon": "sugar", "image": "images/ingredients/sal.svg" }
   ],
   "steps": [
     {
@@ -37,9 +41,16 @@
       "text": "Vuelca las palomitas sobre papel de hornear y extiéndelas con una espátula para que no se peguen. Deja enfriar unos minutos y separa los racimos con las manos."
     }
   ],
-  "notes": [
+  "tips": [
     "No remuevas las palomitas mientras estén tapadas: el caramelo necesita quedarse quieto para no cristalizar.",
     "Guárdalas en un tarro hermético y se mantienen crujientes hasta tres días."
   ],
-  "createdAt": "2026-12-16"
+  "observations": [
+    "Usa una sartén que puedas mover con facilidad: agitar la sartén ayuda a que todos los granos estallen sin quemarse.",
+    "El caramelo se vuelve muy caliente; espera unos minutos antes de separar los racimos con las manos."
+  ],
+  "conservation": "Se conservan crujientes hasta 3 días en un tarro hermético a temperatura ambiente. Si se ablandan, extiéndelas en una bandeja y hornéalas 5 minutos a 150 °C.",
+  "allergens": ["Lácteos"],
+  "utensils": ["Sartén grande con tapa", "Espátula", "Papel de hornear", "Cuenco para servir"],
+  "personalNotes": "Si te gusta el contraste dulce-salado, añade una pizca extra de sal en escamas justo al sacarlas de la sartén."
 }
